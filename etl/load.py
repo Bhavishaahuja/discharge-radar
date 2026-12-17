@@ -110,7 +110,10 @@ def main() -> None:
     # --- cms
     hrrp = ROOT / "data" / "raw" / "cms" / "hrrp.csv"
     if hrrp.exists():
-        con.execute(f"""create table cms.hrrp as
+        # Stage as text first: CMS uses "N/A" and "Too Few to Report" inside numeric columns.
+        con.execute(f"""create temp table hrrp_text as
+            select * from read_csv('{hrrp}', header=true, all_varchar=true, sample_size=-1)""")
+        con.execute("""create table cms.hrrp as
             select "Facility Name" as facility_name, "Facility ID" as facility_id, State as state,
                    "Measure Name" as measure_name,
                    try_cast("Number of Discharges" as int) as discharges,
@@ -119,7 +122,7 @@ def main() -> None:
                    try_cast("Expected Readmission Rate" as double) as expected_rate_pct,
                    try_cast("Number of Readmissions" as int) as readmissions,
                    "Start Date" as period_start, "End Date" as period_end
-            from read_csv('{hrrp}', header=true, all_varchar=true)""")
+            from hrrp_text""")
     else:
         print("NOTE: data/raw/cms/hrrp.csv not found; run etl/fetch_cms.py. CMS benchmark view will be empty.")
         con.execute("""create table cms.hrrp (facility_name varchar, facility_id varchar, state varchar,
