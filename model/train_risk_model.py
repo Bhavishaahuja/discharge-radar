@@ -150,6 +150,7 @@ def plot_capacity(curve: pd.DataFrame, base_rate: float, path: pathlib.Path) -> 
     ax.plot(curve.share * 100, curve.recall * 100, marker="o", color="#2a7f62", label="Risk score")
     ax.plot([0, 100], [0, 100], ls="--", color="#999", label="Calling at random")
     ax.axvline(CALL_CAPACITY * 100, color="#c9a227", lw=1)
+    ax.text(CALL_CAPACITY * 100 + 1, 5, f"Call capacity ({int(CALL_CAPACITY * 100)}%)", color="#8a6d0b", fontsize=9)
     ax.set_xlabel("% of discharged patients called (highest risk first)")
     ax.set_ylabel("% of readmissions caught")
     ax.set_title(f"How many readmissions a call list reaches (base rate {base_rate:.1%})", fontsize=11)
@@ -168,8 +169,18 @@ def main() -> None:
         m = build(kind).fit(train[X], train[y])
         p = m.predict_proba(test[X])[:, 1]
         results[kind] = dict(model=m, p=p, auc=roc_auc_score(test[y], p), ap=average_precision_score(test[y], p))
-    # Prefer the explainable model unless the boosted trees are clearly better (> 0.02 AUC).
-    chosen = "logistic" if results["logistic"]["auc"] >= results["gradient_boosting"]["auc"] - 0.02 else "gradient_boosting"
+    # Prefer the explainable model unless the boosted trees are clearly better: the 95% bootstrap
+    # interval of the AUC difference must sit above zero. With few test positives it rarely does.
+    rng = np.random.default_rng(0)
+    yt_all, diffs = test[y].to_numpy(), []
+    for _ in range(1000):
+        i = rng.integers(0, len(yt_all), len(yt_all))
+        if yt_all[i].sum() in (0, len(i)):
+            continue
+        diffs.append(roc_auc_score(yt_all[i], results["gradient_boosting"]["p"][i])
+                     - roc_auc_score(yt_all[i], results["logistic"]["p"][i]))
+    auc_diff_ci = [float(np.percentile(diffs, 2.5)), float(np.percentile(diffs, 97.5))]
+    chosen = "gradient_boosting" if auc_diff_ci[0] > 0 else "logistic"
     best = results[chosen]
     yt = test[y].to_numpy()
     c = confusion_at_capacity(yt, best["p"], CALL_CAPACITY)
@@ -182,7 +193,13 @@ def main() -> None:
     names = lm.named_steps["pre"].get_feature_names_out()
     coefs = pd.DataFrame({"feature": names, "coef": lm.named_steps["clf"].coef_[0]})
     coefs["odds_ratio"] = np.exp(coefs.coef)
-    coefs["label"] = coefs.feature.str.replace("num__", "").str.replace("cat__", "").map(lambda f: PLAIN.get(f, f))
+    def label(f: str) -> str:
+        f = f.replace("num__", "").replace("cat__", "")
+        for c in CATEGORICAL:
+            if f.startswith(c + "_"):
+                return f"{c.replace('_', ' ').capitalize()}: {f[len(c) + 1:]}"
+        return PLAIN.get(f, f)
+    coefs["label"] = coefs.feature.map(label)
     coefs = coefs.sort_values("coef", ascending=False)
     coefs.to_csv(OUT / "coefficients.csv", index=False)
 
@@ -196,7 +213,7 @@ def main() -> None:
     metrics = dict(
         chosen_model=chosen, test_from=TEST_FROM, call_capacity=CALL_CAPACITY,
         n_train=len(train), n_test=len(test), train_positives=int(train[y].sum()), test_positives=int(yt.sum()),
-        test_base_rate=float(yt.mean()),
+        test_base_rate=float(yt.mean()), auc_diff_gb_minus_lr_ci95=[round(v, 3) for v in auc_diff_ci],
         auc={k: round(v["auc"], 3) for k, v in results.items()},
         avg_precision={k: round(v["ap"], 3) for k, v in results.items()},
         at_capacity=c, curve=curve.to_dict(orient="records"),
@@ -225,7 +242,7 @@ def write_report(m: dict, coefs: pd.DataFrame) -> None:
 {m['test_base_rate']:.1%} base rate). Training on the past and testing on the most recent period mirrors
 how the score would actually be used. Only information available at discharge is used.
 
-**Model:** {('logistic regression (chosen: as accurate as the boosted trees and every weight can be explained)' if m['chosen_model'] == 'logistic' else 'gradient-boosted trees (chosen: clearly more accurate than logistic regression)')}.
+**Model:** {('logistic regression. Gradient-boosted trees scored a little higher, but the 95% bootstrap interval for the difference in AUC (' + str(m['auc_diff_gb_minus_lr_ci95'][0]) + ' to ' + str(m['auc_diff_gb_minus_lr_ci95'][1]) + ') includes zero, so the gain may be noise. Logistic regression wins the tie because every weight can be explained to a nurse manager' if m['chosen_model'] == 'logistic' else 'gradient-boosted trees (clearly more accurate: the 95% bootstrap interval of the AUC gain, ' + str(m['auc_diff_gb_minus_lr_ci95']) + ', excludes zero)')}.
 
 | | Logistic regression | Gradient-boosted trees |
 |---|---|---|
@@ -259,7 +276,9 @@ The threshold is a staffing decision, not a modeling one. More calls catch more 
 
 {drivers}
 
-Odds ratios for numeric features are per one standard deviation; for categories, vs. the reference group.
+Odds ratios for numeric features are per one standard deviation. Categories are one-hot encoded with
+regularization (no single reference group), so read their ratios as relative to an average discharge.
+The valve-surgery weight is large because the much bigger CABG surgery group almost never readmits.
 
 ## Limits
 
