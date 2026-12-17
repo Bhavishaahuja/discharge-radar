@@ -1,0 +1,588 @@
+level,hospital_name,service_line,index_admissions,observed,expected,observed_rate_pct,expected_rate_pct,oe_ratio,z_score,outlier_flag
+hospital_service_line,RUSH COPLEY MEDICAL CENTER,Infectious Disease,2,1.0,0.0,50.0,0.74,67.5,8.12,Too few cases
+hospital_service_line,MT SINAI HOSPITAL MEDICAL CENTER,Infectious Disease,2,1.0,0.0,50.0,1.41,35.41,5.83,Too few cases
+hospital_service_line,CARLE BROMENN MEDICAL CENTER,Orthopedics,5,1.0,0.0,20.0,0.68,29.5,5.29,Too few cases
+hospital_service_line,NORTHSHORE UNIVERSITY HEALTHSYSTEM,Orthopedics,9,1.0,0.1,11.11,0.84,13.23,3.42,Too few cases
+hospital_service_line,MERCER MANOR REHABILITATION LLC,Cardiology,1595,83.0,83.0,5.2,5.2,1.0,-0.0,As expected
+hospital_service_line,MERCER MANOR REHABILITATION LLC,Cardiac Surgery,1412,40.0,40.0,2.83,2.83,1.0,0.0,As expected
+hospital_service_line,ALEXIAN BROTHERS MEDICAL CENTER,Orthopedics,7,0.0,0.1,0.0,0.84,0.0,-0.25,Too few cases
+hospital_service_line,HOLY CROSS HOSPITAL,Infectious Disease,4,0.0,0.0,0.0,0.89,0.0,-0.19,Too few cases
+hospital_service_line,DECATUR MEMORIAL HOSPITAL,Orthopedics,3,0.0,0.1,0.0,1.69,0.0,-0.23,Too few cases
+hospital_service_line,MIDWEST PODIATRY GROUP  PC,Orthopedics,3,0.0,0.0,0.0,1.13,0.0,-0.19,Too few cases
+hospital_service_line,VISN 12: VA Great Lakes Health Care System,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,SCHWAB REHABILITATION HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,RUSH OAK PARK HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,Hoffman Estates,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,ALTON MEMORIAL HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,OSF HEALTHCARE SYSTEM,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,Decatur VA Outpatient Clinic,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,GRANITE CITY ILLINOIS HOSPITAL COMPANY LLC,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,KISHWAUKEE COMMUNITY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,ANDERSON REHABILITATION INSTITUTE  LLC,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,NORTHWEST COMMUNITY HOSPITAL 1,Infectious Disease,6,0.0,0.0,0.0,0.72,0.0,-0.21,Too few cases
+hospital_service_line,KINDRED CHICAGO NORTHLAKE  LLC,Infectious Disease,6,0.0,0.0,0.0,0.72,0.0,-0.21,Too few cases
+hospital_service_line,THE CARLE FOUNDATION HOSPITAL,Orthopedics,4,0.0,0.0,0.0,0.42,0.0,-0.13,Too few cases
+hospital_service_line,COPLEY MEMORIAL HOSPITAL INC,Infectious Disease,3,0.0,0.0,0.0,0.49,0.0,-0.12,Too few cases
+hospital_service_line,ST JOSEPH MEDICAL CENTER,Orthopedics,5,0.0,0.0,0.0,0.83,0.0,-0.21,Too few cases
+hospital_service_line,ALEXIAN BROTHERS BEHAVIORAL HEALTH HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,1.41,0.0,-0.17,Too few cases
+hospital_service_line,ADVOCATE HEALTH AND HOSPITALS CORPORATION,Infectious Disease,11,0.0,0.1,0.0,0.78,0.0,-0.3,Too few cases
+hospital_service_line,ST JOHNS HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,SWEDISH HOSPITAL,Infectious Disease,5,0.0,0.1,0.0,1.55,0.0,-0.28,Too few cases
+hospital_service_line,HSHS HOLY FAMILY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,ST MARGARETS HEALTH PERU,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS HOSPITAL,Infectious Disease,5,0.0,0.1,0.0,1.13,0.0,-0.24,Too few cases
+hospital_service_line,PRESENCE SAINT FRANCIS HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,VALLEY WEST COMMUNITY HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,GARFIELD PARK HOSPITAL LLC,Orthopedics,2,0.0,0.1,0.0,2.93,0.0,-0.25,Too few cases
+hospital_service_line,SOUTHERN ILLINOIS HOSPITAL SERVICES,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,GENESIS HEALTH SYSTEM,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,INSIGHT HOSPITAL AND MEDICAL CENTER CHICAGO,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,OTTAWA REGIONAL HOSPITAL & HEALTHCARE CENTER,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,SWEDISH COVENANT HEALTH,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,ROSELAND COMMUNITY HOSPITAL ASSOCIATION,Infectious Disease,7,0.0,0.1,0.0,0.81,0.0,-0.24,Too few cases
+hospital_service_line,TOUCHETTE REGIONAL HOSPITAL INC,Infectious Disease,3,0.0,0.0,0.0,0.25,0.0,-0.09,Too few cases
+hospital_service_line,ADVENTIST MIDWEST HEALTH,Orthopedics,7,0.0,0.0,0.0,0.24,0.0,-0.13,Too few cases
+hospital_service_line,RUSH UNIVERSITY MEDICAL CENTER,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,THE UNIVERSITY OF CHICAGO MEDICAL CENTER,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL,Orthopedics,3,0.0,0.0,0.0,1.39,0.0,-0.21,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,MERCY HARVARD HOSPITAL INC,Orthopedics,2,0.0,0.0,0.0,0.85,0.0,-0.13,Too few cases
+hospital_service_line,CITY OF CLINTON,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,FRANCISCAN HEALTH OLYMPIA FIELDS & CHICAGO HEIGHTS,Infectious Disease,4,0.0,0.0,0.0,0.19,0.0,-0.09,Too few cases
+hospital_service_line,GRAHAM HOSPITAL ASSOCIATION,Orthopedics,3,0.0,0.0,0.0,1.13,0.0,-0.19,Too few cases
+hospital_service_line,KINDRED SYCAMORE  LLC,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,MIDWEST PODIATRY GROUP  PC,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,SARAH BUSH LINCOLN HEALTH CENTER,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,JERSEY COMMUNITY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,MEMORIAL MEDICAL CENTER,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,GARFIELD PARK HOSPITAL LLC,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,CRAWFORD HOSPITAL DISTRICT,Orthopedics,2,0.0,0.0,0.0,0.85,0.0,-0.13,Too few cases
+hospital_service_line,NORTHWESTERN MEMORIAL HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,DELNOR COMMUNITY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,PIPELINE - WEST SUBURBAN MEDICAL CENTER  LLC,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,ALEXIAN BROTHERS MEDICAL CENTER,Infectious Disease,9,0.0,0.1,0.0,0.56,0.0,-0.23,Too few cases
+hospital_service_line,ROCHELLE COMMUNITY HOSPITAL ASSOCIATION,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,ADVOCATE TRINITY HOSPITAL,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,ANDERSON HOSPITAL,Orthopedics,1,0.0,0.0,0.0,4.17,0.0,-0.21,Too few cases
+hospital_service_line,KATHERINE SHAW BETHEA HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,ALTON MEMORIAL HOSPITAL,Orthopedics,3,0.0,0.0,0.0,1.13,0.0,-0.19,Too few cases
+hospital_service_line,THOREK MEMORIAL HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,PEKIN MEMORIAL HOSPITAL,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,MIDWESTERN REGIONAL MEDICAL CENTER  INC,Infectious Disease,3,0.0,0.0,0.0,0.74,0.0,-0.15,Too few cases
+hospital_service_line,LARABIDA CHILDRENS HOSPITAL,Orthopedics,3,0.0,0.0,0.0,1.39,0.0,-0.21,Too few cases
+hospital_service_line,LOYOLA GOTTLIEB MEMORIAL HOSPITAL,Orthopedics,2,0.0,0.0,0.0,0.85,0.0,-0.13,Too few cases
+hospital_service_line,KINDRED THC NORTH SHORE LLC,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,INSIGHT CHICAGO INC,Infectious Disease,2,0.0,0.0,0.0,1.41,0.0,-0.17,Too few cases
+hospital_service_line,ADVOCATE SHERMAN HOSPITAL,Infectious Disease,3,0.0,0.0,0.0,1.19,0.0,-0.19,Too few cases
+hospital_service_line,Lakeside Clinic,Infectious Disease,2,0.0,0.0,0.0,1.41,0.0,-0.17,Too few cases
+hospital_service_line,OSF HEALTHCARE SYSTEM,Orthopedics,6,0.0,0.0,0.0,0.56,0.0,-0.19,Too few cases
+hospital_service_line,METHODIST HOSPITAL OF CHICAGO,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,MARIANJOY REHABILITATION HOSPITAL,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,SPARTA COMMUNITY HOSPITAL,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,NORTHERN ILLINOIS MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,LORETTO HOSPITAL,Orthopedics,1,0.0,0.0,0.0,4.17,0.0,-0.21,Too few cases
+hospital_service_line,HOSPITAL & MEDICAL FOUNDATION OF PARIS INC,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,INGALLS MEMORIAL HOSPITAL,Orthopedics,6,0.0,0.1,0.0,0.98,0.0,-0.25,Too few cases
+hospital_service_line,PRESENCE CHICAGO HOSPITALS NETWORK,Infectious Disease,5,0.0,0.0,0.0,0.86,0.0,-0.21,Too few cases
+hospital_service_line,ADVENTIST BOLINGBROOK HOSPITAL,Orthopedics,4,0.0,0.0,0.0,0.85,0.0,-0.19,Too few cases
+hospital_service_line,NORTHSHORE UNIVERSITY HEALTHSYSTEM,Infectious Disease,8,0.0,0.0,0.0,0.54,0.0,-0.21,Too few cases
+hospital_service_line,PROCTOR COMMUNITY HOSPITAL,Orthopedics,2,0.0,0.0,0.0,2.08,0.0,-0.21,Too few cases
+hospital_service_line,PASSAVANT MEMORIAL AREA HOSPITAL ASSOCIATION,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,PRESENCE HOLY FAMILY MEDICAL CENTER,Infectious Disease,3,0.0,0.0,0.0,1.64,0.0,-0.22,Too few cases
+hospital_service_line,PROTESTANT MEMORIAL MEDICAL CENTER  INC.,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,MEMORIAL HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,ST MARYS HOSPITAL SISTERS OF THE THIRD ORDER OF ST FRANCIS,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,Rockford Clinic,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,ILLINOIS DEPARTMENT OF HUMAN SERVICES,Infectious Disease,7,0.0,0.1,0.0,1.0,0.0,-0.27,Too few cases
+hospital_service_line,SWEDISHAMERICAN HOSPITAL,Infectious Disease,4,0.0,0.0,0.0,0.89,0.0,-0.19,Too few cases
+hospital_service_line,2014 HEALTH LLC,Orthopedics,2,0.0,0.0,0.0,2.08,0.0,-0.21,Too few cases
+hospital_service_line,REHABILITATION INSTITUTE OF CHICAGO,Orthopedics,6,0.0,0.0,0.0,0.28,0.0,-0.13,Too few cases
+hospital_service_line,Hoffman Estates,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,SAINT ANTHONY MEDICAL CENTER,Infectious Disease,3,0.0,0.0,0.0,0.94,0.0,-0.17,Too few cases
+hospital_service_line,ANDREW MCFARLAND MENTAL HLTH CTR,Infectious Disease,2,0.0,0.0,0.0,1.41,0.0,-0.17,Too few cases
+hospital_service_line,ADVENTIST MIDWEST HEALTH,Infectious Disease,3,0.0,0.1,0.0,2.08,0.0,-0.25,Too few cases
+hospital_service_line,Freeport Clinic,Orthopedics,1,0.0,0.0,0.0,4.17,0.0,-0.21,Too few cases
+hospital_service_line,ABRAHAM LINCOLN MEMORIAL HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,THOMAS H BOYD MEMORIAL HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,ROSELAND COMMUNITY HOSPITAL ASSOCIATION,Orthopedics,6,0.0,0.0,0.0,0.69,0.0,-0.21,Too few cases
+hospital_service_line,GREATER PEORIA SPECIALTY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,CARLE BROMENN MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,INSIGHT HOSPITAL AND MEDICAL CENTER CHICAGO,Orthopedics,2,0.0,0.0,0.0,2.08,0.0,-0.21,Too few cases
+hospital_service_line,SILVER OAKS BEHAVIORAL  LLC,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,SOUTH SHORE HOSPITAL CORPORATION,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,THE UNIVERSITY OF CHICAGO MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,WABASH GENERAL HOSPITAL DISTRICT,Orthopedics,2,0.0,0.0,0.0,0.85,0.0,-0.13,Too few cases
+hospital_service_line,SWEDISH HOSPITAL,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,SWEDISH COVENANT HEALTH,Infectious Disease,3,0.0,0.0,0.0,0.25,0.0,-0.09,Too few cases
+hospital_service_line,ELMHURST MEMORIAL HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,PROCTOR HOSPITAL,Orthopedics,2,0.0,0.0,0.0,0.85,0.0,-0.13,Too few cases
+hospital_service_line,HSHS HOLY FAMILY HOSPITAL,Orthopedics,1,0.0,0.0,0.0,1.69,0.0,-0.13,Too few cases
+hospital_service_line,ST ANTHONY'S MEMORIAL HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD O,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,PALOS COMMUNITY HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,HOLY CROSS HOSPITAL,Orthopedics,8,0.0,0.1,0.0,0.94,0.0,-0.28,Too few cases
+hospital_service_line,ST JOSEPHS HOSPITAL BREESE OF THE HOSPITAL SISTERS OF THE THIRD ORDER,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,ILLINOIS DEPARTMENT OF HUMAN SERVICES,Orthopedics,4,0.0,0.0,0.0,0.42,0.0,-0.13,Too few cases
+hospital_service_line,MARSHALL BROWNING HOSPITAL ASSOCIATION,Orthopedics,2,0.0,0.0,0.0,1.69,0.0,-0.19,Too few cases
+hospital_service_line,Chicago Vet Center,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,Belleville Clinic,Orthopedics,1,0.0,0.0,0.0,4.17,0.0,-0.21,Too few cases
+hospital_service_line,ROCHELLE COMMUNITY HOSPITAL ASSOCIATION,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,ADVOCATE SHERMAN HOSPITAL,Orthopedics,4,0.0,0.1,0.0,1.47,0.0,-0.25,Too few cases
+hospital_service_line,PRESENCE HOLY FAMILY MEDICAL CENTER,Orthopedics,2,0.0,0.0,0.0,2.08,0.0,-0.21,Too few cases
+hospital_service_line,ADVOCATE GOOD SAMARITAN HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,JOHN H STROGER JR HOSPITAL,Orthopedics,2,0.0,0.0,0.0,0.85,0.0,-0.13,Too few cases
+hospital_service_line,NAPERVILLE PSYCHIATRIC VENTURES,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,OSF SAINT ANTHONY'S HEALTH CENTER,Orthopedics,1,0.0,0.0,0.0,4.17,0.0,-0.21,Too few cases
+hospital_service_line,HUMBOLDT PARK HEALTH,Infectious Disease,1,0.0,0.0,0.0,2.08,0.0,-0.15,Too few cases
+hospital_service_line,GOTTLIEB MEMORIAL HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,VAN MATRE ENCOMPASS HEALTH REHABILITATION HOSPITAL  LLC,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,Evanston Vet Center,Orthopedics,2,0.0,0.1,0.0,2.93,0.0,-0.25,Too few cases
+hospital_service_line,MORRISON COMMUNITY HOSPITAL DISTRICT,Infectious Disease,3,0.0,0.0,0.0,0.25,0.0,-0.09,Too few cases
+hospital_service_line,VISTA MEDICAL CENTER EAST,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,PEKIN MEMORIAL HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,REHABILITATION INSTITUTE OF CHICAGO,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,Captain James A. Lovell Federal Health Care Center,Orthopedics,1,0.0,0.0,0.0,4.17,0.0,-0.21,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,Infectious Disease,15,0.0,0.1,0.0,0.49,0.0,-0.27,Too few cases
+hospital_service_line,CRAWFORD HOSPITAL DISTRICT,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,LORETTO HOSPITAL,Infectious Disease,4,0.0,0.0,0.0,0.52,0.0,-0.15,Too few cases
+hospital_service_line,INGALLS MEMORIAL HOSPITAL,Infectious Disease,6,0.0,0.0,0.0,0.72,0.0,-0.21,Too few cases
+hospital_service_line,Jesse Brown VA Medical Center,Infectious Disease,2,0.0,0.0,0.0,0.74,0.0,-0.12,Too few cases
+hospital_service_line,INSIGHT CHICAGO INC,Orthopedics,4,0.0,0.0,0.0,0.85,0.0,-0.19,Too few cases
+hospital_service_line,PRESENCE SAINT JOSEPH HOSPITAL - CHICAGO,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,ST MARYS HOSPITAL SISTERS OF THE THIRD ORDER OF ST FRANCIS,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,LARABIDA CHILDRENS HOSPITAL,Infectious Disease,4,0.0,0.0,0.0,0.89,0.0,-0.19,Too few cases
+hospital_service_line,GOTTLIEB COMMUNITY HEALTH SERVICES CORPORATION,Infectious Disease,2,0.0,0.0,0.0,1.04,0.0,-0.15,Too few cases
+hospital_service_line,ADVOCATE CONDELL MEDICAL CENTER,Infectious Disease,2,0.0,0.0,0.0,0.37,0.0,-0.09,Too few cases
+hospital_service_line,SAINT ANTHONY MEDICAL CENTER,Orthopedics,5,0.0,0.1,0.0,1.51,0.0,-0.28,Too few cases
+hospital_service_line,ADVENTIST BOLINGBROOK HOSPITAL,Infectious Disease,4,0.0,0.0,0.0,0.89,0.0,-0.19,Too few cases
+hospital_service_line,V COVINGTON  LLC,Orthopedics,4,0.0,0.0,0.0,1.04,0.0,-0.21,Too few cases
+hospital_service_line,PRESENCE CHICAGO HOSPITALS NETWORK,Orthopedics,4,0.0,0.0,0.0,0.42,0.0,-0.13,Too few cases
+hospital_service_line,NORTHERN ILLINOIS MEDICAL CENTER,Orthopedics,4,0.0,0.0,0.0,0.42,0.0,-0.13,Too few cases
+hospital_service_line,METHODIST HOSPITAL OF CHICAGO,Infectious Disease,2,0.0,0.0,0.0,1.41,0.0,-0.17,Too few cases
+hospital_service_line,KATHERINE SHAW BETHEA HOSPITAL,Orthopedics,4,0.0,0.1,0.0,1.47,0.0,-0.25,Too few cases
+hospital_service_line,MIDWESTERN REGIONAL MEDICAL CENTER  INC,Orthopedics,3,0.0,0.0,0.0,0.56,0.0,-0.13,Too few cases
+hospital_service_line,BLESSINGCARE CORPORATION,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,COMMUNITY FIRST MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.74,0.0,-0.09,Too few cases
+hospital_service_line,MORRIS HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GATEWAY REGIONAL MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ABRAHAM LINCOLN MEMORIAL HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SARAH BUSH LINCOLN HEALTH CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THE UNIVERSITY OF CHICAGO MEDICAL CENTER,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SHRINERS HOSPITALS FOR CHILDREN,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH UNIVERSITY MEDICAL CENTER,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GARFIELD PARK HOSPITAL LLC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE SHERMAN HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOSPITAL & MEDICAL FOUNDATION OF PARIS INC,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KIRBY MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ILLINOIS DEPARTMENT OF HUMAN SERVICES,Neurology,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SILVER OAKS BEHAVIORAL  LLC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BLESSING HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH COVENANT HEALTH,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHERN ILLINOIS MEDICAL CENTER,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE TRINITY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY MEDICAL CENTER,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PALOS COMMUNITY HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,REHABILITATION INSTITUTE OF CHICAGO,Internal Medicine,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,DELNOR COMMUNITY HOSPITAL,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEMORIAL HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED THC NORTH SHORE LLC,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST ANTHONY'S MEMORIAL HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD O,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,2014 HEALTH LLC,Infectious Disease,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST BERNARD HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH UNIVERSITY MEDICAL CENTER,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Lakeside Clinic,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOOPESTON COMMUNITY MEMORIAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JOHN H STROGER JR HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Hoffman Estates,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Evanston Clinic,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,V COVINGTON  LLC,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INSIGHT CHICAGO INC,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ABRAHAM LINCOLN MEMORIAL HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INSIGHT CHICAGO INC,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CHICAGO HOSPITALS NETWORK,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ELMHURST MEMORIAL HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PALOS COMMUNITY HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MARIANJOY REHABILITATION HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MEMORIAL MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST JOSEPH MEDICAL CENTER,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ELMHURST MEMORIAL HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST MIDWEST HEALTH,Obstetrics,7,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED SYCAMORE  LLC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GARFIELD PARK HOSPITAL LLC,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MERCY HARVARD HOSPITAL INC,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,UNIVERSITY OF ILLINOIS HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEDICINE MCHENRY HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED SYCAMORE  LLC,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MT SINAI HOSPITAL MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOPEDALE MEDICAL FOUNDATION,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,V COVINGTON  LLC,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SILVER OAKS BEHAVIORAL  LLC,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BLESSINGCARE CORPORATION,Internal Medicine,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH COVENANT HEALTH,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,Internal Medicine,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MT SINAI HOSPITAL MEDICAL CENTER,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HARTGROVE HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEMORIAL HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHSHORE UNIVERSITY HEALTHSYSTEM,Obstetrics,7,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTH SHORE HOSPITAL CORPORATION,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JOHN H STROGER JR HOSPITAL,Neurology,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST ANTHONY'S MEMORIAL HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD O,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH COPLEY MEDICAL CENTER,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MERCY HARVARD HOSPITAL INC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GIBSON COMMUNITY HOSPITAL ASSOCIATION,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST JOSEPH MEDICAL CENTER,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH COPLEY MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MACNEAL  HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY MEDICAL CENTER,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KIRBY MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED SYCAMORE  LLC,Orthopedics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FRANKLIN HOSPITAL DISTRICT,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RIVERSIDE MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CHICAGO HOSPITALS NETWORK,Neurology,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VAN MATRE ENCOMPASS HEALTH REHABILITATION HOSPITAL  LLC,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JACKSON PARK HOSPITAL FOUNDATION,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ANDREW MCFARLAND MENTAL HLTH CTR,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MIDWEST PODIATRY GROUP  PC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GALESBURG COTTAGE HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST BERNARD HOSPITAL,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ILLINOIS DEPARTMENT OF HUMAN SERVICES,General Surgery,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE HOLY FAMILY MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALEXIAN BROTHERS MEDICAL CENTER,Obstetrics,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THE CARLE FOUNDATION HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,DECATUR MEMORIAL HOSPITAL,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SARAH D CULBERTSON MEMORIAL HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GRAHAM HOSPITAL ASSOCIATION,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KATHERINE SHAW BETHEA HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. MARGARET'S HEALTH - SPRING VALLEY,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LORETTO HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LORETTO HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT JOSEPH HOSPITAL - CHICAGO,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOLY CROSS HOSPITAL,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PAVILION FOUNDATION  THE,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FREEPORT MEMORIAL HOSPITAL,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTHERN ILLINOIS HOSPITAL SERVICES,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Jesse Brown VA Medical Center,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VISN 12: VA Great Lakes Health Care System,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GOTTLIEB MEMORIAL HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HAMILTON MEMORIAL HOSPITAL DISTRICT,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PAVILION FOUNDATION  THE,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COPLEY MEMORIAL HOSPITAL INC,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JAVON BEA HOSPITAL,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SPARTA COMMUNITY HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT FRANCIS MEDICAL CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,OSF HEALTHCARE SYSTEM,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HEARTLAND REGIONAL MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Evanston Clinic,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CARLINVILLE AREA HOSPITAL ASSOCIATION,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MARIANJOY REHABILITATION HOSPITAL,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY HOSPITAL,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT FRANCIS HOSPITAL,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN LAKE FOREST HOSPITAL,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HARRISBURG MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS HOSPITAL,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CRAWFORD HOSPITAL DISTRICT,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CITY OF CLINTON,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PROCTOR COMMUNITY HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CITY OF CLINTON,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST BOLINGBROOK HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VALLEY WEST COMMUNITY HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT FRANCIS HOSPITAL,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INSIGHT HOSPITAL AND MEDICAL CENTER CHICAGO,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE GOOD SAMARITAN HOSPITAL,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,UNIVERSITY OF ILLINOIS HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,OTTAWA REGIONAL HOSPITAL & HEALTHCARE CENTER,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HARTGROVE HOSPITAL,Internal Medicine,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. JOSEPHS HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD ORDER OF ST,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JAVON BEA HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE RESURRECTION MEDICAL CENTER,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GENESIS HEALTH SYSTEM,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GOTTLIEB MEMORIAL HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST ALEXIUS MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALEXIAN BROTHERS BEHAVIORAL HEALTH HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MOUNT SINAI HOSPITAL MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,TOUCHETTE REGIONAL HOSPITAL INC,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GOTTLIEB COMMUNITY HEALTH SERVICES CORPORATION,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN LAKE FOREST HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. ELIZABETH'S HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD ORDER OF,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL ASSOCIATION,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CARLE EUREKA HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MENDOTA COMMUNITY HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GENESIS HEALTH SYSTEM,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FRANCISCAN HEALTH OLYMPIA FIELDS & CHICAGO HEIGHTS,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MASON HOSPITAL DISTRICT,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PARIS COMMUNITY HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CARLINVILLE AREA HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FRANCISCAN HEALTH OLYMPIA FIELDS & CHICAGO HEIGHTS,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN LAKE FOREST HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BHC STREAMWOOD HOSPITAL INC,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FREEPORT MEMORIAL HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SILVER CROSS HOSPITAL & MEDICAL CENTERS,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Chicago Vet Center,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Decatur VA Outpatient Clinic,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INGALLS MEMORIAL HOSPITAL,Neurology,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CARLE EUREKA HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BLESSINGCARE CORPORATION,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NAPERVILLE PSYCHIATRIC VENTURES,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,McHenry Clinic,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Springfield  IL Vet Center,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INGALLS MEMORIAL HOSPITAL,Pulmonology,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FRANCISCAN HEALTH OLYMPIA FIELDS & CHICAGO HEIGHTS,General Surgery,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RIVERSIDE MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,Orthopedics,13,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT JOSEPH HOSPITAL - CHICAGO,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT JAMES HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED CHICAGO NORTHLAKE  LLC,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE HEALTH AND HOSPITALS CORPORATION,Neurology,7,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LOYOLA UNIVERSITY MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE CONDELL MEDICAL CENTER,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED CHICAGO NORTHLAKE  LLC,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COMMUNITY FIRST MEDICAL CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,REHABILITATION INSTITUTE OF CHICAGO,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MORRISON COMMUNITY HOSPITAL DISTRICT,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTHERN ILLINOIS HOSPITAL SERVICES,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LARABIDA CHILDRENS HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST MARY MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BHC STREAMWOOD HOSPITAL INC,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INGALLS MEMORIAL HOSPITAL,General Surgery,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GENESIS HEALTH SYSTEM,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT JOSEPH HOSPITAL - ELGIN,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST BOLINGBROOK HOSPITAL,Obstetrics,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,Obstetrics,12,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE HEALTH AND HOSPITALS CORPORATION,Orthopedics,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH HOSPITAL,Neurology,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ANN & ROBERT H. LURIE CHILDREN'S HOSPITAL OF CHICAGO,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,OSF HEALTHCARE SYSTEM,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE CONDELL MEDICAL CENTER,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. ELIZABETH'S HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD ORDER OF,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE HEALTH AND HOSPITALS CORPORATION,Obstetrics,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GRANITE CITY ILLINOIS HOSPITAL COMPANY LLC,Neurology,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HUMBOLDT PARK HEALTH,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,2014 HEALTH LLC,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS HOSPITAL,Neurology,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ANDERSON HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FREEPORT MEMORIAL HOSPITAL,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COPLEY MEMORIAL HOSPITAL INC,Orthopedics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALTON MEMORIAL HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,2014 HEALTH LLC,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOLY CROSS HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COMMUNITY FIRST MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE HEALTH AND HOSPITALS CORPORATION,General Surgery,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,TAYLORVILLE MEMORIAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ANDERSON REHABILITATION INSTITUTE  LLC,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ROCHELLE COMMUNITY HOSPITAL ASSOCIATION,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RICHLAND MEMORIAL HOSPITAL INC,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COPLEY MEMORIAL HOSPITAL INC,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE CONDELL MEDICAL CENTER,Orthopedics,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL ASSOCIATION,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. ELIZABETH'S HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD ORDER OF,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VISN 12: VA Great Lakes Health Care System,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JAVON BEA HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COPLEY MEMORIAL HOSPITAL INC,Obstetrics,7,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JOHN H STROGER JR HOSPITAL,Infectious Disease,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Jesse Brown VA Medical Center,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LARABIDA CHILDRENS HOSPITAL,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST BOLINGBROOK HOSPITAL,General Surgery,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,General Surgery,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GIBSON COMMUNITY HOSPITAL ASSOCIATION,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY HOSPITAL,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE GOOD SAMARITAN HOSPITAL,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COPLEY MEMORIAL HOSPITAL INC,General Surgery,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOLY CROSS HOSPITAL,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LOYOLA GOTTLIEB MEMORIAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,Pulmonology,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MARIANJOY REHABILITATION HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT FRANCIS HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Jesse Brown VA Medical Center,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HUMBOLDT PARK HEALTH,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. ELIZABETH'S HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD ORDER OF,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED CHICAGO NORTHLAKE  LLC,Neurology,7,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BHC STREAMWOOD HOSPITAL INC,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JAVON BEA HOSPITAL,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTHERN ILLINOIS HOSPITAL SERVICES,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GOTTLIEB MEMORIAL HOSPITAL,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTHERN ILLINOIS HOSPITAL SERVICES,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HEARTLAND REGIONAL MEDICAL CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED CHICAGO NORTHLAKE  LLC,Orthopedics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN LAKE FOREST HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALEXIAN BROTHERS BEHAVIORAL HEALTH HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MENDOTA COMMUNITY HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COMMUNITY FIRST MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VISTA MEDICAL CENTER EAST,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GATEWAY REGIONAL MEDICAL CENTER,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GOTTLIEB COMMUNITY HEALTH SERVICES CORPORATION,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MERCER MANOR REHABILITATION LLC,Internal Medicine,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,TRINITY ROCK ISLAND,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST ALEXIUS MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST BOLINGBROOK HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWEST COMMUNITY HOSPITAL 1,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,OSF HEALTHCARE SYSTEM,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE GOOD SAMARITAN HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH OAK PARK HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST JOSEPH'S HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ROSELAND COMMUNITY HOSPITAL ASSOCIATION,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RIVERSIDE MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,FREEPORT MEMORIAL HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOLY CROSS HOSPITAL,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PAVILION FOUNDATION  THE,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH UNIVERSITY MEDICAL CENTER,Infectious Disease,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT FRANCIS HOSPITAL,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INSIGHT HOSPITAL AND MEDICAL CENTER CHICAGO,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HARDIN COUNTY GENERAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COUNTY OF CLAY,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PROCTOR COMMUNITY HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,EDWARD HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,2014 HEALTH LLC,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE CONDELL MEDICAL CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,2014 HEALTH LLC,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ROSELAND COMMUNITY HOSPITAL ASSOCIATION,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CENTRAL AND SUBURBAN HOSPITALS NETWORK,Neurology,9,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SCHWAB REHABILITATION HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SILVER CROSS HOSPITAL & MEDICAL CENTERS,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SILVER CROSS HOSPITAL & MEDICAL CENTERS,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ROSELAND COMMUNITY HOSPITAL ASSOCIATION,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,TOUCHETTE REGIONAL HOSPITAL INC,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWEST COMMUNITY HOSPITAL 1,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VISN 12: VA Great Lakes Health Care System,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,COOK COUNTY,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HILLSBORO AREA HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT FRANCIS MEDICAL CENTER,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN LAKE FOREST HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RIVEREDGE HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Chicago Heights Vet Center,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MASON HOSPITAL DISTRICT,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST MARYS HOSPITAL SISTERS OF THE THIRD ORDER OF ST FRANCIS,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Aurora Vet Center,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ROSELAND COMMUNITY HOSPITAL ASSOCIATION,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VAN MATRE ENCOMPASS HEALTH REHABILITATION HOSPITAL  LLC,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALTON MEMORIAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INGALLS MEMORIAL HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GRANITE CITY ILLINOIS HOSPITAL COMPANY LLC,Orthopedics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT JOSEPH HOSPITAL - CHICAGO,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VALLEY WEST COMMUNITY HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THE BOARD OF TRUSTEES OF THE UNIVERSITY OF ILLINOIS,Internal Medicine,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MARIANJOY REHABILITATION HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE SAINT JOSEPH HOSPITAL - ELGIN,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CARLE EUREKA HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST GLENOAKS HOSPITAL,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SHRINERS HOSPITALS FOR CHILDREN,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST JOSEPH MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HARTGROVE HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HARTGROVE HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Chicago Heights Vet Center,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,LOYOLA UNIVERSITY MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST ANTHONY'S MEMORIAL HOSPITAL OF THE HOSPITAL SISTERS OF THE THIRD O,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GALESBURG COTTAGE HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PROTESTANT MEMORIAL MEDICAL CENTER  INC.,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST BERNARD HOSPITAL,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHERN ILLINOIS MEDICAL CENTER,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY MEDICAL CENTER,Obstetrics,6,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Mattoon Community Based Outpatient Clinic,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PASSAVANT MEMORIAL AREA HOSPITAL ASSOCIATION,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PANA COMMUNITY HOSPITAL ASSOCIATION,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MEMORIAL MEDICAL CENTER,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,V COVINGTON  LLC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEMORIAL HOSPITAL,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEDICINE MCHENRY HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PROCTOR COMMUNITY HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CARLE BROMENN MEDICAL CENTER,Neurology,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH UNIVERSITY MEDICAL CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEMORIAL HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE NORTH SIDE HEALTH NETWORK,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MIDWEST PODIATRY GROUP  PC,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THE UNIVERSITY OF CHICAGO MEDICAL CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED THC NORTH SHORE LLC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST. MARGARET'S HEALTH - SPRING VALLEY,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JACKSON PARK HOSPITAL FOUNDATION,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KINDRED THC NORTH SHORE LLC,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BLESSING HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHSHORE UNIVERSITY HEALTHSYSTEM,Neurology,9,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,KATHERINE SHAW BETHEA HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JACKSON PARK HOSPITAL FOUNDATION,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE SHERMAN HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ILLINOIS DEPARTMENT OF HUMAN SERVICES,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,JOHN H STROGER JR HOSPITAL,Obstetrics,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOOPESTON COMMUNITY MEMORIAL HOSPITAL,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST JOSEPHS HOSPITAL BREESE OF THE HOSPITAL SISTERS OF THE THIRD ORDER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Oak Lawn Clinic,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST JOSEPH MEDICAL CENTER,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GALESBURG HOSPITAL CORPORATION,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,DECATUR MEMORIAL HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MCDONOUGH COUNTY HOSPITAL DISTRICT,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ANDREW MCFARLAND MENTAL HLTH CTR,Obstetrics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MORRIS HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHSHORE UNIVERSITY HEALTHSYSTEM,General Surgery,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THE CARLE FOUNDATION HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVOCATE NORTH SIDE HEALTH NETWORK,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH COVENANT HEALTH,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH COPLEY MEDICAL CENTER,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,VIBRA PHYSICIANS LLC,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALEXIAN BROTHERS MEDICAL CENTER,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,TRINITY MEDICAL CENTER,Orthopedics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT FRANCIS MEDICAL CENTER,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HOSPITAL & MEDICAL FOUNDATION OF PARIS INC,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MEMORIAL MEDICAL CENTER,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,TRINITY MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RED BUD REGIONAL HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISH COVENANT HEALTH,Neurology,5,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISHAMERICAN HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Hoffman Estates,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTH SHORE HOSPITAL CORPORATION,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MEMORIAL MEDICAL CENTER,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE CHICAGO HOSPITALS NETWORK,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ELMHURST MEMORIAL HOSPITAL,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,NORTHWESTERN MEMORIAL HOSPITAL,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,V COVINGTON  LLC,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SWEDISHAMERICAN HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ILLINOIS DEPARTMENT OF HUMAN SERVICES,Obstetrics,4,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,DELNOR COMMUNITY HOSPITAL,Orthopedics,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MIDWEST PODIATRY GROUP  PC,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,CENTRAL DUPAGE HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HAMMOND HENRY DIST HOSPITAL,Infectious Disease,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PROTESTANT MEMORIAL MEDICAL CENTER  INC.,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Orland Park Vet Center,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MARION HOSPITAL CORPORATION,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SCHUYLER COUNTY HOSPITAL DISTRICT,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SOUTH SHORE HOSPITAL CORPORATION,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PALOS COMMUNITY HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE HOLY FAMILY MEDICAL CENTER,Pulmonology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ALEXIAN BROTHERS MEDICAL CENTER,General Surgery,3,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,INSIGHT CHICAGO INC,Obstetrics,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ST BERNARD HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ANDREW MCFARLAND MENTAL HLTH CTR,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,Chicago Heights Vet Center,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SARAH BUSH LINCOLN HEALTH CENTER,Neurology,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MACNEAL  HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THOREK MEMORIAL HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,GREATER PEORIA SPECIALTY HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,THOMAS H BOYD MEMORIAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST MIDWEST HEALTH,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,DELNOR COMMUNITY HOSPITAL,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,RUSH UNIVERSITY MEDICAL CENTER,General Surgery,2,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,HILLSBORO AREA HOSPITAL  INC.,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,BLESSING HOSPITAL,General Surgery,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MC DONOUGH DISTRICT HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,ADVENTIST MIDWEST HEALTH,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,MACNEAL  HOSPITAL,Orthopedics,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,DECATUR MEMORIAL HOSPITAL,Neurology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,SAINT ANTHONY MEDICAL CENTER,Pulmonology,1,0.0,0.0,0.0,0.0,,,Too few cases
+hospital_service_line,PRESENCE HOLY FAMILY MEDICAL CENTER,Obstetrics,1,0.0,0.0,0.0,0.0,,,Too few cases
+service_line,All hospitals,Cardiology,1595,83.0,56.1,5.2,3.52,1.48,3.67,Higher than expected
+service_line,All hospitals,Cardiac Surgery,1412,40.0,43.6,2.83,3.09,0.92,-0.56,As expected
+service_line,All hospitals,Infectious Disease,266,2.0,6.9,0.75,2.58,0.29,-1.89,As expected
+service_line,All hospitals,Orthopedics,314,2.0,8.8,0.64,2.8,0.23,-2.33,Lower than expected
+service_line,All hospitals,Pulmonology,63,0.0,1.4,0.0,2.23,0.0,-1.2,As expected
+service_line,All hospitals,Obstetrics,230,0.0,3.4,0.0,1.5,0.0,-1.87,As expected
+service_line,All hospitals,Internal Medicine,7,0.0,0.3,0.0,3.63,0.0,-0.51,Too few cases
+service_line,All hospitals,Neurology,207,0.0,4.4,0.0,2.11,0.0,-2.12,Lower than expected
+service_line,All hospitals,General Surgery,95,0.0,2.1,0.0,2.24,0.0,-1.48,As expected

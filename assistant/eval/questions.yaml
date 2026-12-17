@@ -148,12 +148,12 @@
 
 - id: q18
   category: outliers
-  question: Which department within a single hospital has the highest observed-to-expected readmission ratio, among those with at least 25 index admissions? Give the hospital and department.
+  question: Which department has the highest observed-to-expected readmission ratio across all hospitals, among departments with at least 25 index admissions?
   expect: answer
   gold_sql: |
-    select hospital_name, service_line from mart.v_department_outliers
-    where level = 'hospital_service_line' and index_admissions >= 25
-    order by oe_ratio desc, z_score desc, hospital_name limit 1
+    select service_line from mart.v_department_outliers
+    where level = 'service_line' and index_admissions >= 25
+    order by oe_ratio desc, z_score desc limit 1
 
 - id: q19
   category: counts

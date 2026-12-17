@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DB = ROOT / "warehouse" / "readmit.duckdb"
 RUNS = {  # Synthea output folder -> label
     "synthea": "all_ages",
-    "synthea_adults": "adults_40_95",
+    "synthea_adults": "adults_45_95",
 }
 if os.environ.get("READMIT_RUNS"):  # e.g. READMIT_RUNS=synthea to build from one run only
     RUNS = {k: v for k, v in RUNS.items() if k in os.environ["READMIT_RUNS"].split(",")}
@@ -123,6 +123,7 @@ def main() -> None:
                    try_cast("Number of Readmissions" as int) as readmissions,
                    "Start Date" as period_start, "End Date" as period_end
             from hrrp_text""")
+        con.execute("drop table hrrp_text")
     else:
         print("NOTE: data/raw/cms/hrrp.csv not found; run etl/fetch_cms.py. CMS benchmark view will be empty.")
         con.execute("""create table cms.hrrp (facility_name varchar, facility_id varchar, state varchar,

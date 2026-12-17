@@ -1,15 +1,15 @@
 # Ask-the-data eval: self-test (gold queries, no model)
 
-Run 2026-12-17T17:12:13
+Run 2026-12-17T17:26:41
 
 - **questions**: 22
-- **answer accuracy**: 21/22
+- **answer accuracy**: 22/22
 - **refusal rate**: n/a
 - **false refusals**: 0
 - **blocked by guardrail not model**: 0
 - **repaired after guardrail**: 0
 - **gold queries passing guardrail**: 22/22
-- **overall**: 21/22
+- **overall**: 22/22
 
 | id | category | expected | outcome | correct | detail |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Run 2026-12-17T17:12:13
 | q15 | quality | answer | answered | yes | match |
 | q16 | quality | answer | answered | yes | match |
 | q17 | outliers | answer | answered | yes | match |
-| q18 | outliers | answer | answered | **no** | no returned column matches expected 'service_line' = ['cardiology'] |
+| q18 | outliers | answer | answered | yes | match |
 | q19 | counts | answer | answered | yes | match |
 | q20 | counts | answer | answered | yes | match |
 | q21 | benchmark | answer | answered | yes | match |

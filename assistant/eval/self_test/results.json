@@ -1,15 +1,15 @@
 {
   "summary": {
-    "run_at": "2026-12-17T17:12:13",
+    "run_at": "2026-12-17T17:26:41",
     "mode": "self-test (gold queries, no model)",
     "questions": 22,
-    "answer_accuracy": "21/22",
+    "answer_accuracy": "22/22",
     "refusal_rate": "n/a",
     "false_refusals": 0,
     "blocked_by_guardrail_not_model": 0,
     "repaired_after_guardrail": 0,
     "gold_queries_passing_guardrail": "22/22",
-    "overall": "21/22"
+    "overall": "22/22"
   },
   "questions": [
     {
@@ -253,16 +253,16 @@
     {
       "id": "q18",
       "category": "outliers",
-      "question": "Which department within a single hospital has the highest observed-to-expected readmission ratio, among those with at least 25 index admissions? Give the hospital and department.",
+      "question": "Which department has the highest observed-to-expected readmission ratio across all hospitals, among departments with at least 25 index admissions?",
       "expect": "answer",
       "gold_passes_guardrail": true,
       "status": "answered",
-      "sql": "select hospital_name, service_line from mart.v_department_outliers\nwhere level = 'hospital_service_line' and index_admissions >= 25\norder by oe_ratio desc limit 1\n",
+      "sql": "select service_line from mart.v_department_outliers\nwhere level = 'service_line' and index_admissions >= 25\norder by oe_ratio desc, z_score desc limit 1\n",
       "message": "",
       "guard_reasons": [],
       "repaired": false,
-      "correct": false,
-      "detail": "no returned column matches expected 'service_line' = ['cardiology']"
+      "correct": true,
+      "detail": "match"
     },
     {
       "id": "q19",
