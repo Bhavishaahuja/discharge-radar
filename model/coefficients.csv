@@ -1,36 +1,36 @@
 feature,coef,odds_ratio,label
-cat__condition_group_Cardiac surgery (valve),3.8037726999886385,44.87014717387486,Condition group: Cardiac surgery (valve)
-cat__condition_group_Acute MI,1.4880282797596585,4.42835542729993,Condition group: Acute MI
-num__hx_heart_failure,1.1014858176493636,3.0086329845691053,Has heart failure
-cat__condition_group_COVID-19,0.8860065976493008,2.4254245898212243,Condition group: COVID-19
-num__icu_flag,0.7983659817751281,2.2219073235519415,ICU stay
-cat__payer_type_Medicare,0.45529398717579284,1.5766368259152233,Payer type: Medicare
-num__los_days,0.420578913696252,1.5228428950934825,Length of stay (days)
-cat__payer_type_Dual eligible,0.3178009609170021,1.3741027338590537,Payer type: Dual eligible
-cat__payer_type_Uninsured,0.2911427705170214,1.3379555909260965,Payer type: Uninsured
-num__hx_copd,0.2710916732553715,1.3113952847491144,Has COPD
-num__outpatient_visits_12m,0.21214191190548418,1.2363233216283083,Clinic visits in prior 12 months
-num__ed_visits_6m,0.16266142086693192,1.176638237084158,ER visits in prior 6 months
-cat__condition_group_Cardiac surgery (CABG),0.14162231841316172,1.1521414237527998,Condition group: Cardiac surgery (CABG)
-num__active_disorders,0.14131964871070785,1.1517927582187963,Number of active chronic conditions
-cat__sex_Female,0.02325445537966859,1.0235269483528457,Sex: Female
-num__hx_afib,-0.022000458801875226,0.9782397862328588,Has atrial fibrillation
-cat__sex_Male,-0.06268272287174854,0.9392414262423215,Sex: Male
-cat__condition_group_Cardiac workup,-0.06341984044983584,0.9385493499790962,Condition group: Cardiac workup
-num__hx_hypertension,-0.11141552490799257,0.8945669568375101,Has hypertension
-cat__condition_group_infrequent_sklearn,-0.13688122772868855,0.8720737981670043,Condition group: infrequent_sklearn
-cat__payer_type_Commercial,-0.14131564901301644,0.8682152171647254,Payer type: Commercial
-num__hx_diabetes,-0.2106986744027278,0.8100181093019023,Has diabetes
-num__hx_dementia,-0.2392306916550329,0.7872332532812392,Has dementia
-num__hx_cancer,-0.26968786185416993,0.7636178113887666,Has cancer
-num__hx_ckd,-0.3420622047993305,0.7103040190159439,Has chronic kidney disease
-cat__condition_group_Heart failure,-0.41177629042420943,0.6624724609095215,Condition group: Heart failure
-num__age_at_admit,-0.4554643552307057,0.6341534271067836,Age
-cat__condition_group_General surgery,-0.45559080659171414,0.6340732426126637,Condition group: General surgery
-cat__condition_group_COPD,-0.6328567333415195,0.5310724994045546,Condition group: COPD
-cat__condition_group_Orthopedic surgery,-0.8511064975796913,0.4269422599144583,Condition group: Orthopedic surgery
-cat__payer_type_Medicaid,-0.9623503370888761,0.3819940153623939,Payer type: Medicaid
-num__log_stay_cost,-1.2087251826197727,0.29857766891648935,Cost of the stay (log)
-num__prior_admits_12m,-1.2648607509506165,0.2822786004306886,Hospital stays in prior 12 months
-cat__condition_group_Obstetric,-1.314829216234409,0.26852017821065477,Condition group: Obstetric
-cat__condition_group_Sleep study,-2.4923975509527825,0.08271142380912029,Condition group: Sleep study
+cat__condition_group_Cardiac surgery (valve),3.7545583251094308,42.71534934630589,Condition group: Cardiac surgery (valve)
+cat__condition_group_Acute MI,1.4178078749522676,4.128061287933932,Condition group: Acute MI
+cat__condition_group_COVID-19,0.9399687513461703,2.55990142360599,Condition group: COVID-19
+num__hx_heart_failure,0.9209193823795523,2.511598448137429,Has heart failure
+num__icu_flag,0.9025311142953357,2.465836533176354,ICU stay
+cat__payer_type_Medicare,0.5051040674658983,1.6571579677179142,Payer type: Medicare
+num__los_days,0.3878960369272907,1.473876547588119,Length of stay (days)
+cat__payer_type_Dual eligible,0.31823363711747144,1.3746974040495363,Payer type: Dual eligible
+num__ed_visits_6m,0.25712932621011114,1.2932123621988298,ER visits in prior 6 months
+num__hx_copd,0.23378647547262596,1.2633747019192572,Has COPD
+num__outpatient_visits_12m,0.22261331798633952,1.249337384026223,Clinic visits in prior 12 months
+cat__payer_type_Uninsured,0.2078833558998861,1.23106956417218,Payer type: Uninsured
+num__active_disorders,0.19253335802555735,1.2123169435325298,Number of active chronic conditions
+cat__condition_group_Cardiac surgery (CABG),0.13448281049113403,1.143944994980755,Condition group: Cardiac surgery (CABG)
+cat__sex_Female,0.03681105387132308,1.0374969712811004,Sex: Female
+num__hx_afib,-0.036361225127788145,0.9642919040971285,Has atrial fibrillation
+cat__sex_Male,-0.04062470645717538,0.9601894152246235,Sex: Male
+cat__condition_group_Cardiac workup,-0.07026303573928441,0.9321485992605357,Condition group: Cardiac workup
+cat__payer_type_Commercial,-0.08163575377573246,0.9216075896512705,Payer type: Commercial
+num__hx_hypertension,-0.12124651095199004,0.8858155694368894,Has hypertension
+num__hx_cancer,-0.17783904278426055,0.8370771462529967,Has cancer
+num__hx_dementia,-0.20027224881628267,0.8185078849387722,Has dementia
+cat__condition_group_Heart failure,-0.20636199190141175,0.8135385286153568,Condition group: Heart failure
+num__hx_diabetes,-0.22889848526991985,0.7954092751646623,Has diabetes
+cat__condition_group_infrequent_sklearn,-0.27776021538775886,0.757478431411793,Condition group: infrequent_sklearn
+num__hx_ckd,-0.3011944045825573,0.7399339122202627,Has chronic kidney disease
+cat__condition_group_General surgery,-0.4607015711064162,0.6308409104645016,Condition group: General surgery
+num__age_at_admit,-0.47455239329949184,0.622163478690418,Age
+cat__condition_group_COPD,-0.582564993769221,0.5584640710097221,Condition group: COPD
+cat__payer_type_Medicaid,-0.9533989592933808,0.38542873792464194,Payer type: Medicaid
+cat__condition_group_Orthopedic surgery,-0.9534285370877663,0.38541733796127503,Condition group: Orthopedic surgery
+num__log_stay_cost,-1.135881904231192,0.3211387827626944,Cost of the stay (log)
+num__prior_admits_12m,-1.3190900185967516,0.267378500759198,Hospital stays in prior 12 months
+cat__condition_group_Obstetric,-1.3213121907939027,0.2667849993640728,Condition group: Obstetric
+cat__condition_group_Sleep study,-2.3782388786990953,0.09271371391314011,Condition group: Sleep study
