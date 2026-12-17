@@ -1,123 +1,123 @@
 {
-  "chosen_model": "logistic",
+  "chosen_model": "gradient_boosting",
   "test_from": "2024-01-01",
   "call_capacity": 0.2,
-  "n_train": 3084,
-  "n_test": 1105,
-  "train_positives": 91,
-  "test_positives": 36,
-  "test_base_rate": 0.03257918552036199,
+  "n_train": 3101,
+  "n_test": 1116,
+  "train_positives": 95,
+  "test_positives": 35,
+  "test_base_rate": 0.03136200716845878,
   "auc_diff_gb_minus_lr_ci95": [
-    -0.006,
-    0.063
+    0.004,
+    0.064
   ],
   "auc": {
-    "logistic": 0.827,
-    "gradient_boosting": 0.857
+    "logistic": 0.822,
+    "gradient_boosting": 0.855
   },
   "avg_precision": {
-    "logistic": 0.124,
-    "gradient_boosting": 0.125
+    "logistic": 0.118,
+    "gradient_boosting": 0.118
   },
   "at_capacity": {
     "share": 0.2,
-    "calls": 221,
-    "tp": 24,
-    "fp": 197,
-    "fn": 12,
-    "tn": 872,
-    "recall": 0.6666666666666666,
-    "precision": 0.1085972850678733,
-    "threshold": 0.6746310634689401
+    "calls": 223,
+    "tp": 27,
+    "fp": 196,
+    "fn": 8,
+    "tn": 885,
+    "recall": 0.7714285714285715,
+    "precision": 0.1210762331838565,
+    "threshold": 0.409800947490497
   },
   "curve": [
     {
       "share": 0.05,
-      "calls": 55,
-      "tp": 4,
-      "fp": 51,
-      "fn": 32,
-      "tn": 1018,
-      "recall": 0.1111111111111111,
-      "precision": 0.07272727272727272,
-      "threshold": 0.8992326624364226
+      "calls": 56,
+      "tp": 8,
+      "fp": 48,
+      "fn": 27,
+      "tn": 1033,
+      "recall": 0.22857142857142856,
+      "precision": 0.14285714285714285,
+      "threshold": 0.8227472047370035
     },
     {
       "share": 0.1,
-      "calls": 110,
-      "tp": 9,
-      "fp": 101,
-      "fn": 27,
-      "tn": 968,
-      "recall": 0.25,
-      "precision": 0.08181818181818182,
-      "threshold": 0.8387358312103197
+      "calls": 112,
+      "tp": 14,
+      "fp": 98,
+      "fn": 21,
+      "tn": 983,
+      "recall": 0.4,
+      "precision": 0.125,
+      "threshold": 0.7307331953927233
     },
     {
       "share": 0.2,
-      "calls": 221,
-      "tp": 24,
-      "fp": 197,
-      "fn": 12,
-      "tn": 872,
-      "recall": 0.6666666666666666,
-      "precision": 0.1085972850678733,
-      "threshold": 0.6746310634689401
+      "calls": 223,
+      "tp": 27,
+      "fp": 196,
+      "fn": 8,
+      "tn": 885,
+      "recall": 0.7714285714285715,
+      "precision": 0.1210762331838565,
+      "threshold": 0.409800947490497
     },
     {
       "share": 0.3,
-      "calls": 332,
+      "calls": 335,
       "tp": 31,
-      "fp": 301,
-      "fn": 5,
-      "tn": 768,
-      "recall": 0.8611111111111112,
-      "precision": 0.09337349397590361,
-      "threshold": 0.41754612448341194
+      "fp": 304,
+      "fn": 4,
+      "tn": 777,
+      "recall": 0.8857142857142857,
+      "precision": 0.09253731343283582,
+      "threshold": 0.11571481827628753
     },
     {
       "share": 0.4,
-      "calls": 442,
+      "calls": 446,
       "tp": 34,
-      "fp": 408,
-      "fn": 2,
-      "tn": 661,
-      "recall": 0.9444444444444444,
-      "precision": 0.07692307692307693,
-      "threshold": 0.14330359450936533
+      "fp": 412,
+      "fn": 1,
+      "tn": 669,
+      "recall": 0.9714285714285714,
+      "precision": 0.07623318385650224,
+      "threshold": 0.0498251347024607
     },
     {
       "share": 0.5,
-      "calls": 552,
-      "tp": 35,
-      "fp": 517,
+      "calls": 558,
+      "tp": 34,
+      "fp": 524,
       "fn": 1,
-      "tn": 552,
-      "recall": 0.9722222222222222,
-      "precision": 0.06340579710144928,
-      "threshold": 0.07892506486255199
+      "tn": 557,
+      "recall": 0.9714285714285714,
+      "precision": 0.06093189964157706,
+      "threshold": 0.024089404158074007
     },
     {
       "share": 0.75,
-      "calls": 829,
-      "tp": 35,
-      "fp": 794,
+      "calls": 837,
+      "tp": 34,
+      "fp": 803,
       "fn": 1,
-      "tn": 275,
-      "recall": 0.9722222222222222,
-      "precision": 0.04221954161640531,
-      "threshold": 0.024679962580231772
+      "tn": 278,
+      "recall": 0.9714285714285714,
+      "precision": 0.04062126642771804,
+      "threshold": 0.006573149888302718
     },
     {
       "share": 1.0,
-      "calls": 1105,
-      "tp": 36,
-      "fp": 1069,
+      "calls": 1116,
+      "tp": 35,
+      "fp": 1081,
       "fn": 0,
       "tn": 0,
       "recall": 1.0,
-      "precision": 0.03257918552036199,
-      "threshold": 3.0356301956498526e-08
+      "precision": 0.03136200716845878,
+      "threshold": 4.850915245450376e-05
     }
   ]
 }
