@@ -1,301 +1,301 @@
 measure,direction,measurement_year,payer_type,denominator,numerator,rate_pct
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,All,2223,1823.0,82.01
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Commercial,738,599.0,81.17
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Dual eligible,177,152.0,85.88
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Medicaid,196,157.0,80.1
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Medicare,997,818.0,82.05
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Uninsured,115,97.0,84.35
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,All,2186,1810.0,82.8
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Commercial,723,602.0,83.26
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Dual eligible,174,145.0,83.33
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Medicaid,191,157.0,82.2
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Medicare,996,824.0,82.73
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Uninsured,102,82.0,80.39
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,All,2155,1787.0,82.92
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Commercial,702,572.0,81.48
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Dual eligible,179,153.0,85.47
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Medicaid,190,155.0,81.58
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Medicare,983,819.0,83.32
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Uninsured,101,88.0,87.13
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,All,2122,1748.0,82.38
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Commercial,698,576.0,82.52
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Dual eligible,181,149.0,82.32
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Medicaid,182,144.0,79.12
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Medicare,956,790.0,82.64
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Uninsured,105,89.0,84.76
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,All,2087,1731.0,82.94
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Commercial,685,566.0,82.63
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Dual eligible,159,134.0,84.28
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Medicaid,198,159.0,80.3
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Medicare,933,778.0,83.39
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Uninsured,112,94.0,83.93
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,All,2069,1719.0,83.08
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Commercial,684,561.0,82.02
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Dual eligible,163,137.0,84.05
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Medicaid,192,158.0,82.29
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Medicare,926,774.0,83.59
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Uninsured,104,89.0,85.58
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,All,2059,1710.0,83.05
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Commercial,675,554.0,82.07
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Dual eligible,162,137.0,84.57
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Medicaid,182,149.0,81.87
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Medicare,933,778.0,83.39
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Uninsured,107,92.0,85.98
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,All,2025,1687.0,83.31
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Commercial,643,538.0,83.67
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Dual eligible,162,137.0,84.57
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Medicaid,178,148.0,83.15
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Medicare,935,777.0,83.1
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Uninsured,107,87.0,81.31
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,All,1995,1659.0,83.16
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Commercial,631,517.0,81.93
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Dual eligible,155,136.0,87.74
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Medicaid,168,138.0,82.14
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Medicare,931,773.0,83.03
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Uninsured,110,95.0,86.36
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,All,1982,1612.0,81.33
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Commercial,618,501.0,81.07
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Dual eligible,165,139.0,84.24
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Medicaid,165,136.0,82.42
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Medicare,922,742.0,80.48
-Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Uninsured,112,94.0,83.93
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,All,2223,393.0,17.68
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Commercial,738,138.0,18.7
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Dual eligible,177,24.0,13.56
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Medicaid,196,39.0,19.9
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Medicare,997,174.0,17.45
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Uninsured,115,18.0,15.65
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,All,2186,369.0,16.88
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Commercial,723,120.0,16.6
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Dual eligible,174,28.0,16.09
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Medicaid,191,34.0,17.8
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Medicare,996,168.0,16.87
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Uninsured,102,19.0,18.63
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,All,2155,359.0,16.66
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Commercial,702,128.0,18.23
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Dual eligible,179,25.0,13.97
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Medicaid,190,34.0,17.89
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Medicare,983,160.0,16.28
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Uninsured,101,12.0,11.88
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,All,2122,365.0,17.2
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Commercial,698,119.0,17.05
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Dual eligible,181,31.0,17.13
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Medicaid,182,38.0,20.88
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Medicare,956,162.0,16.95
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Uninsured,105,15.0,14.29
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,All,2087,347.0,16.63
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Commercial,685,116.0,16.93
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Dual eligible,159,23.0,14.47
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Medicaid,198,38.0,19.19
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Medicare,933,153.0,16.4
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Uninsured,112,17.0,15.18
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,All,2069,341.0,16.48
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Commercial,684,120.0,17.54
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Dual eligible,163,25.0,15.34
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Medicaid,192,34.0,17.71
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Medicare,926,148.0,15.98
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Uninsured,104,14.0,13.46
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,All,2059,343.0,16.66
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Commercial,675,119.0,17.63
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Dual eligible,162,25.0,15.43
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Medicaid,182,33.0,18.13
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Medicare,933,152.0,16.29
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Uninsured,107,14.0,13.08
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,All,2025,331.0,16.35
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Commercial,643,103.0,16.02
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Dual eligible,162,25.0,15.43
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Medicaid,178,29.0,16.29
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Medicare,935,154.0,16.47
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Uninsured,107,20.0,18.69
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,All,1995,327.0,16.39
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Commercial,631,110.0,17.43
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Dual eligible,155,19.0,12.26
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Medicaid,168,30.0,17.86
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Medicare,931,155.0,16.65
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Uninsured,110,13.0,11.82
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,All,1982,357.0,18.01
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Commercial,618,113.0,18.28
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Dual eligible,165,26.0,15.76
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Medicaid,165,28.0,16.97
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Medicare,922,175.0,18.98
-Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Uninsured,112,15.0,13.39
-Diabetes: HbA1c tested,higher is better,2017,All,2223,1830.0,82.32
-Diabetes: HbA1c tested,higher is better,2017,Commercial,738,600.0,81.3
-Diabetes: HbA1c tested,higher is better,2017,Dual eligible,177,153.0,86.44
-Diabetes: HbA1c tested,higher is better,2017,Medicaid,196,157.0,80.1
-Diabetes: HbA1c tested,higher is better,2017,Medicare,997,823.0,82.55
-Diabetes: HbA1c tested,higher is better,2017,Uninsured,115,97.0,84.35
-Diabetes: HbA1c tested,higher is better,2018,All,2186,1819.0,83.21
-Diabetes: HbA1c tested,higher is better,2018,Commercial,723,605.0,83.68
-Diabetes: HbA1c tested,higher is better,2018,Dual eligible,174,146.0,83.91
-Diabetes: HbA1c tested,higher is better,2018,Medicaid,191,157.0,82.2
-Diabetes: HbA1c tested,higher is better,2018,Medicare,996,828.0,83.13
-Diabetes: HbA1c tested,higher is better,2018,Uninsured,102,83.0,81.37
-Diabetes: HbA1c tested,higher is better,2019,All,2155,1796.0,83.34
-Diabetes: HbA1c tested,higher is better,2019,Commercial,702,574.0,81.77
-Diabetes: HbA1c tested,higher is better,2019,Dual eligible,179,154.0,86.03
-Diabetes: HbA1c tested,higher is better,2019,Medicaid,190,156.0,82.11
-Diabetes: HbA1c tested,higher is better,2019,Medicare,983,823.0,83.72
-Diabetes: HbA1c tested,higher is better,2019,Uninsured,101,89.0,88.12
-Diabetes: HbA1c tested,higher is better,2020,All,2122,1758.0,82.85
-Diabetes: HbA1c tested,higher is better,2020,Commercial,698,580.0,83.09
-Diabetes: HbA1c tested,higher is better,2020,Dual eligible,181,150.0,82.87
-Diabetes: HbA1c tested,higher is better,2020,Medicaid,182,144.0,79.12
-Diabetes: HbA1c tested,higher is better,2020,Medicare,956,794.0,83.05
-Diabetes: HbA1c tested,higher is better,2020,Uninsured,105,90.0,85.71
-Diabetes: HbA1c tested,higher is better,2021,All,2087,1742.0,83.47
-Diabetes: HbA1c tested,higher is better,2021,Commercial,685,570.0,83.21
-Diabetes: HbA1c tested,higher is better,2021,Dual eligible,159,136.0,85.53
-Diabetes: HbA1c tested,higher is better,2021,Medicaid,198,160.0,80.81
-Diabetes: HbA1c tested,higher is better,2021,Medicare,933,781.0,83.71
-Diabetes: HbA1c tested,higher is better,2021,Uninsured,112,95.0,84.82
-Diabetes: HbA1c tested,higher is better,2022,All,2069,1729.0,83.57
-Diabetes: HbA1c tested,higher is better,2022,Commercial,684,564.0,82.46
-Diabetes: HbA1c tested,higher is better,2022,Dual eligible,163,138.0,84.66
-Diabetes: HbA1c tested,higher is better,2022,Medicaid,192,159.0,82.81
-Diabetes: HbA1c tested,higher is better,2022,Medicare,926,778.0,84.02
-Diabetes: HbA1c tested,higher is better,2022,Uninsured,104,90.0,86.54
-Diabetes: HbA1c tested,higher is better,2023,All,2059,1718.0,83.44
-Diabetes: HbA1c tested,higher is better,2023,Commercial,675,557.0,82.52
-Diabetes: HbA1c tested,higher is better,2023,Dual eligible,162,137.0,84.57
-Diabetes: HbA1c tested,higher is better,2023,Medicaid,182,149.0,81.87
-Diabetes: HbA1c tested,higher is better,2023,Medicare,933,782.0,83.82
-Diabetes: HbA1c tested,higher is better,2023,Uninsured,107,93.0,86.92
-Diabetes: HbA1c tested,higher is better,2024,All,2025,1696.0,83.75
-Diabetes: HbA1c tested,higher is better,2024,Commercial,643,540.0,83.98
-Diabetes: HbA1c tested,higher is better,2024,Dual eligible,162,137.0,84.57
-Diabetes: HbA1c tested,higher is better,2024,Medicaid,178,149.0,83.71
-Diabetes: HbA1c tested,higher is better,2024,Medicare,935,782.0,83.64
-Diabetes: HbA1c tested,higher is better,2024,Uninsured,107,88.0,82.24
-Diabetes: HbA1c tested,higher is better,2025,All,1995,1669.0,83.66
-Diabetes: HbA1c tested,higher is better,2025,Commercial,631,521.0,82.57
-Diabetes: HbA1c tested,higher is better,2025,Dual eligible,155,136.0,87.74
-Diabetes: HbA1c tested,higher is better,2025,Medicaid,168,138.0,82.14
-Diabetes: HbA1c tested,higher is better,2025,Medicare,931,777.0,83.46
-Diabetes: HbA1c tested,higher is better,2025,Uninsured,110,97.0,88.18
-Diabetes: HbA1c tested,higher is better,2026,All,1982,1625.0,81.99
-Diabetes: HbA1c tested,higher is better,2026,Commercial,618,505.0,81.72
-Diabetes: HbA1c tested,higher is better,2026,Dual eligible,165,139.0,84.24
-Diabetes: HbA1c tested,higher is better,2026,Medicaid,165,137.0,83.03
-Diabetes: HbA1c tested,higher is better,2026,Medicare,922,747.0,81.02
-Diabetes: HbA1c tested,higher is better,2026,Uninsured,112,97.0,86.61
-Follow-up within 30 days of discharge,higher is better,2017,All,374,160.0,42.78
-Follow-up within 30 days of discharge,higher is better,2017,Commercial,84,32.0,38.1
-Follow-up within 30 days of discharge,higher is better,2017,Dual eligible,40,16.0,40.0
-Follow-up within 30 days of discharge,higher is better,2017,Medicaid,14,9.0,64.29
-Follow-up within 30 days of discharge,higher is better,2017,Medicare,221,99.0,44.8
-Follow-up within 30 days of discharge,higher is better,2017,Uninsured,15,4.0,26.67
-Follow-up within 30 days of discharge,higher is better,2018,All,388,171.0,44.07
-Follow-up within 30 days of discharge,higher is better,2018,Commercial,69,28.0,40.58
-Follow-up within 30 days of discharge,higher is better,2018,Dual eligible,52,23.0,44.23
-Follow-up within 30 days of discharge,higher is better,2018,Medicaid,20,7.0,35.0
-Follow-up within 30 days of discharge,higher is better,2018,Medicare,232,112.0,48.28
-Follow-up within 30 days of discharge,higher is better,2018,Uninsured,15,1.0,6.67
-Follow-up within 30 days of discharge,higher is better,2019,All,412,174.0,42.23
-Follow-up within 30 days of discharge,higher is better,2019,Commercial,75,24.0,32.0
-Follow-up within 30 days of discharge,higher is better,2019,Dual eligible,47,29.0,61.7
-Follow-up within 30 days of discharge,higher is better,2019,Medicaid,23,12.0,52.17
-Follow-up within 30 days of discharge,higher is better,2019,Medicare,255,107.0,41.96
-Follow-up within 30 days of discharge,higher is better,2019,Uninsured,12,2.0,16.67
-Follow-up within 30 days of discharge,higher is better,2020,All,517,184.0,35.59
-Follow-up within 30 days of discharge,higher is better,2020,Commercial,133,37.0,27.82
-Follow-up within 30 days of discharge,higher is better,2020,Dual eligible,51,23.0,45.1
-Follow-up within 30 days of discharge,higher is better,2020,Medicaid,49,13.0,26.53
-Follow-up within 30 days of discharge,higher is better,2020,Medicare,260,101.0,38.85
-Follow-up within 30 days of discharge,higher is better,2020,Uninsured,24,10.0,41.67
-Follow-up within 30 days of discharge,higher is better,2021,All,460,229.0,49.78
-Follow-up within 30 days of discharge,higher is better,2021,Commercial,112,42.0,37.5
-Follow-up within 30 days of discharge,higher is better,2021,Dual eligible,36,20.0,55.56
-Follow-up within 30 days of discharge,higher is better,2021,Medicaid,25,9.0,36.0
-Follow-up within 30 days of discharge,higher is better,2021,Medicare,264,147.0,55.68
-Follow-up within 30 days of discharge,higher is better,2021,Uninsured,23,11.0,47.83
-Follow-up within 30 days of discharge,higher is better,2022,All,397,184.0,46.35
-Follow-up within 30 days of discharge,higher is better,2022,Commercial,73,23.0,31.51
-Follow-up within 30 days of discharge,higher is better,2022,Dual eligible,45,22.0,48.89
-Follow-up within 30 days of discharge,higher is better,2022,Medicaid,33,19.0,57.58
-Follow-up within 30 days of discharge,higher is better,2022,Medicare,233,116.0,49.79
-Follow-up within 30 days of discharge,higher is better,2022,Uninsured,13,4.0,30.77
-Follow-up within 30 days of discharge,higher is better,2023,All,399,168.0,42.11
-Follow-up within 30 days of discharge,higher is better,2023,Commercial,89,30.0,33.71
-Follow-up within 30 days of discharge,higher is better,2023,Dual eligible,54,30.0,55.56
-Follow-up within 30 days of discharge,higher is better,2023,Medicaid,27,7.0,25.93
-Follow-up within 30 days of discharge,higher is better,2023,Medicare,219,97.0,44.29
-Follow-up within 30 days of discharge,higher is better,2023,Uninsured,10,4.0,40.0
-Follow-up within 30 days of discharge,higher is better,2024,All,358,157.0,43.85
-Follow-up within 30 days of discharge,higher is better,2024,Commercial,59,24.0,40.68
-Follow-up within 30 days of discharge,higher is better,2024,Dual eligible,40,19.0,47.5
-Follow-up within 30 days of discharge,higher is better,2024,Medicaid,24,9.0,37.5
-Follow-up within 30 days of discharge,higher is better,2024,Medicare,223,103.0,46.19
-Follow-up within 30 days of discharge,higher is better,2024,Uninsured,12,2.0,16.67
-Follow-up within 30 days of discharge,higher is better,2025,All,393,176.0,44.78
-Follow-up within 30 days of discharge,higher is better,2025,Commercial,71,29.0,40.85
-Follow-up within 30 days of discharge,higher is better,2025,Dual eligible,48,24.0,50.0
-Follow-up within 30 days of discharge,higher is better,2025,Medicaid,30,9.0,30.0
-Follow-up within 30 days of discharge,higher is better,2025,Medicare,231,112.0,48.48
-Follow-up within 30 days of discharge,higher is better,2025,Uninsured,13,2.0,15.38
-Follow-up within 30 days of discharge,higher is better,2026,All,304,132.0,43.42
-Follow-up within 30 days of discharge,higher is better,2026,Commercial,59,20.0,33.9
-Follow-up within 30 days of discharge,higher is better,2026,Dual eligible,43,19.0,44.19
-Follow-up within 30 days of discharge,higher is better,2026,Medicaid,14,4.0,28.57
-Follow-up within 30 days of discharge,higher is better,2026,Medicare,180,86.0,47.78
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,All,2292,1881.0,82.07
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Commercial,754,604.0,80.11
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Dual eligible,175,147.0,84.0
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Medicaid,210,184.0,87.62
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Medicare,1041,861.0,82.71
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2017,Uninsured,112,85.0,75.89
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,All,2269,1847.0,81.4
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Commercial,745,590.0,79.19
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Dual eligible,176,153.0,86.93
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Medicaid,197,166.0,84.26
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Medicare,1036,848.0,81.85
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2018,Uninsured,115,90.0,78.26
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,All,2250,1832.0,81.42
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Commercial,737,590.0,80.05
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Dual eligible,167,146.0,87.43
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Medicaid,208,175.0,84.13
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Medicare,1026,836.0,81.48
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2019,Uninsured,112,85.0,75.89
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,All,2179,1783.0,81.83
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Commercial,725,577.0,79.59
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Dual eligible,173,150.0,86.71
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Medicaid,185,155.0,83.78
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Medicare,981,816.0,83.18
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2020,Uninsured,115,85.0,73.91
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,All,2165,1773.0,81.89
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Commercial,714,580.0,81.23
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Dual eligible,168,145.0,86.31
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Medicaid,184,146.0,79.35
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Medicare,979,812.0,82.94
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2021,Uninsured,120,90.0,75.0
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,All,2170,1772.0,81.66
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Commercial,704,564.0,80.11
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Dual eligible,171,147.0,85.96
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Medicaid,187,155.0,82.89
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Medicare,987,818.0,82.88
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2022,Uninsured,121,88.0,72.73
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,All,2127,1751.0,82.32
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Commercial,681,551.0,80.91
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Dual eligible,179,153.0,85.47
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Medicaid,172,146.0,84.88
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Medicare,967,807.0,83.45
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2023,Uninsured,128,94.0,73.44
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,All,2067,1688.0,81.66
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Commercial,671,538.0,80.18
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Dual eligible,179,151.0,84.36
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Medicaid,174,147.0,84.48
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Medicare,927,770.0,83.06
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2024,Uninsured,116,82.0,70.69
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,All,2024,1664.0,82.21
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Commercial,649,534.0,82.28
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Dual eligible,159,134.0,84.28
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Medicaid,177,150.0,84.75
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Medicare,921,760.0,82.52
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2025,Uninsured,118,86.0,72.88
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,All,1994,1612.0,80.84
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Commercial,641,513.0,80.03
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Dual eligible,163,138.0,84.66
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Medicaid,178,150.0,84.27
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Medicare,893,726.0,81.3
+Diabetes: HbA1c < 8.0% (controlled),higher is better,2026,Uninsured,119,85.0,71.43
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,All,2292,398.0,17.36
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Commercial,754,144.0,19.1
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Dual eligible,175,25.0,14.29
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Medicaid,210,26.0,12.38
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Medicare,1041,176.0,16.91
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2017,Uninsured,112,27.0,24.11
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,All,2269,409.0,18.03
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Commercial,745,147.0,19.73
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Dual eligible,176,22.0,12.5
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Medicaid,197,31.0,15.74
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Medicare,1036,185.0,17.86
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2018,Uninsured,115,24.0,20.87
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,All,2250,405.0,18.0
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Commercial,737,138.0,18.72
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Dual eligible,167,20.0,11.98
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Medicaid,208,32.0,15.38
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Medicare,1026,188.0,18.32
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2019,Uninsured,112,27.0,24.11
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,All,2179,384.0,17.62
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Commercial,725,140.0,19.31
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Dual eligible,173,21.0,12.14
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Medicaid,185,29.0,15.68
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Medicare,981,164.0,16.72
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2020,Uninsured,115,30.0,26.09
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,All,2165,376.0,17.37
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Commercial,714,124.0,17.37
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Dual eligible,168,21.0,12.5
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Medicaid,184,36.0,19.57
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Medicare,979,165.0,16.85
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2021,Uninsured,120,30.0,25.0
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,All,2170,383.0,17.65
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Commercial,704,131.0,18.61
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Dual eligible,171,22.0,12.87
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Medicaid,187,31.0,16.58
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Medicare,987,166.0,16.82
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2022,Uninsured,121,33.0,27.27
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,All,2127,360.0,16.93
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Commercial,681,120.0,17.62
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Dual eligible,179,24.0,13.41
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Medicaid,172,25.0,14.53
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Medicare,967,157.0,16.24
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2023,Uninsured,128,34.0,26.56
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,All,2067,366.0,17.71
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Commercial,671,125.0,18.63
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Dual eligible,179,26.0,14.53
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Medicaid,174,26.0,14.94
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Medicare,927,155.0,16.72
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2024,Uninsured,116,34.0,29.31
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,All,2024,347.0,17.14
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Commercial,649,107.0,16.49
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Dual eligible,159,23.0,14.47
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Medicaid,177,26.0,14.69
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Medicare,921,159.0,17.26
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2025,Uninsured,118,32.0,27.12
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,All,1994,371.0,18.61
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Commercial,641,123.0,19.19
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Dual eligible,163,23.0,14.11
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Medicaid,178,27.0,15.17
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Medicare,893,164.0,18.37
+Diabetes: HbA1c > 9.0% or untested (poor control),lower is better,2026,Uninsured,119,34.0,28.57
+Diabetes: HbA1c tested,higher is better,2017,All,2292,1895.0,82.68
+Diabetes: HbA1c tested,higher is better,2017,Commercial,754,610.0,80.9
+Diabetes: HbA1c tested,higher is better,2017,Dual eligible,175,150.0,85.71
+Diabetes: HbA1c tested,higher is better,2017,Medicaid,210,185.0,88.1
+Diabetes: HbA1c tested,higher is better,2017,Medicare,1041,865.0,83.09
+Diabetes: HbA1c tested,higher is better,2017,Uninsured,112,85.0,75.89
+Diabetes: HbA1c tested,higher is better,2018,All,2269,1861.0,82.02
+Diabetes: HbA1c tested,higher is better,2018,Commercial,745,598.0,80.27
+Diabetes: HbA1c tested,higher is better,2018,Dual eligible,176,154.0,87.5
+Diabetes: HbA1c tested,higher is better,2018,Medicaid,197,166.0,84.26
+Diabetes: HbA1c tested,higher is better,2018,Medicare,1036,852.0,82.24
+Diabetes: HbA1c tested,higher is better,2018,Uninsured,115,91.0,79.13
+Diabetes: HbA1c tested,higher is better,2019,All,2250,1847.0,82.09
+Diabetes: HbA1c tested,higher is better,2019,Commercial,737,600.0,81.41
+Diabetes: HbA1c tested,higher is better,2019,Dual eligible,167,147.0,88.02
+Diabetes: HbA1c tested,higher is better,2019,Medicaid,208,176.0,84.62
+Diabetes: HbA1c tested,higher is better,2019,Medicare,1026,839.0,81.77
+Diabetes: HbA1c tested,higher is better,2019,Uninsured,112,85.0,75.89
+Diabetes: HbA1c tested,higher is better,2020,All,2179,1799.0,82.56
+Diabetes: HbA1c tested,higher is better,2020,Commercial,725,588.0,81.1
+Diabetes: HbA1c tested,higher is better,2020,Dual eligible,173,152.0,87.86
+Diabetes: HbA1c tested,higher is better,2020,Medicaid,185,156.0,84.32
+Diabetes: HbA1c tested,higher is better,2020,Medicare,981,818.0,83.38
+Diabetes: HbA1c tested,higher is better,2020,Uninsured,115,85.0,73.91
+Diabetes: HbA1c tested,higher is better,2021,All,2165,1790.0,82.68
+Diabetes: HbA1c tested,higher is better,2021,Commercial,714,591.0,82.77
+Diabetes: HbA1c tested,higher is better,2021,Dual eligible,168,147.0,87.5
+Diabetes: HbA1c tested,higher is better,2021,Medicaid,184,148.0,80.43
+Diabetes: HbA1c tested,higher is better,2021,Medicare,979,814.0,83.15
+Diabetes: HbA1c tested,higher is better,2021,Uninsured,120,90.0,75.0
+Diabetes: HbA1c tested,higher is better,2022,All,2170,1790.0,82.49
+Diabetes: HbA1c tested,higher is better,2022,Commercial,704,575.0,81.68
+Diabetes: HbA1c tested,higher is better,2022,Dual eligible,171,149.0,87.13
+Diabetes: HbA1c tested,higher is better,2022,Medicaid,187,156.0,83.42
+Diabetes: HbA1c tested,higher is better,2022,Medicare,987,822.0,83.28
+Diabetes: HbA1c tested,higher is better,2022,Uninsured,121,88.0,72.73
+Diabetes: HbA1c tested,higher is better,2023,All,2127,1768.0,83.12
+Diabetes: HbA1c tested,higher is better,2023,Commercial,681,562.0,82.53
+Diabetes: HbA1c tested,higher is better,2023,Dual eligible,179,155.0,86.59
+Diabetes: HbA1c tested,higher is better,2023,Medicaid,172,147.0,85.47
+Diabetes: HbA1c tested,higher is better,2023,Medicare,967,810.0,83.76
+Diabetes: HbA1c tested,higher is better,2023,Uninsured,128,94.0,73.44
+Diabetes: HbA1c tested,higher is better,2024,All,2067,1703.0,82.39
+Diabetes: HbA1c tested,higher is better,2024,Commercial,671,547.0,81.52
+Diabetes: HbA1c tested,higher is better,2024,Dual eligible,179,153.0,85.47
+Diabetes: HbA1c tested,higher is better,2024,Medicaid,174,148.0,85.06
+Diabetes: HbA1c tested,higher is better,2024,Medicare,927,773.0,83.39
+Diabetes: HbA1c tested,higher is better,2024,Uninsured,116,82.0,70.69
+Diabetes: HbA1c tested,higher is better,2025,All,2024,1678.0,82.91
+Diabetes: HbA1c tested,higher is better,2025,Commercial,649,543.0,83.67
+Diabetes: HbA1c tested,higher is better,2025,Dual eligible,159,136.0,85.53
+Diabetes: HbA1c tested,higher is better,2025,Medicaid,177,151.0,85.31
+Diabetes: HbA1c tested,higher is better,2025,Medicare,921,762.0,82.74
+Diabetes: HbA1c tested,higher is better,2025,Uninsured,118,86.0,72.88
+Diabetes: HbA1c tested,higher is better,2026,All,1994,1624.0,81.44
+Diabetes: HbA1c tested,higher is better,2026,Commercial,641,519.0,80.97
+Diabetes: HbA1c tested,higher is better,2026,Dual eligible,163,140.0,85.89
+Diabetes: HbA1c tested,higher is better,2026,Medicaid,178,151.0,84.83
+Diabetes: HbA1c tested,higher is better,2026,Medicare,893,729.0,81.63
+Diabetes: HbA1c tested,higher is better,2026,Uninsured,119,85.0,71.43
+Follow-up within 30 days of discharge,higher is better,2017,All,416,163.0,39.18
+Follow-up within 30 days of discharge,higher is better,2017,Commercial,99,35.0,35.35
+Follow-up within 30 days of discharge,higher is better,2017,Dual eligible,37,13.0,35.14
+Follow-up within 30 days of discharge,higher is better,2017,Medicaid,29,12.0,41.38
+Follow-up within 30 days of discharge,higher is better,2017,Medicare,238,99.0,41.6
+Follow-up within 30 days of discharge,higher is better,2017,Uninsured,13,4.0,30.77
+Follow-up within 30 days of discharge,higher is better,2018,All,372,145.0,38.98
+Follow-up within 30 days of discharge,higher is better,2018,Commercial,96,21.0,21.88
+Follow-up within 30 days of discharge,higher is better,2018,Dual eligible,27,16.0,59.26
+Follow-up within 30 days of discharge,higher is better,2018,Medicaid,28,5.0,17.86
+Follow-up within 30 days of discharge,higher is better,2018,Medicare,215,99.0,46.05
+Follow-up within 30 days of discharge,higher is better,2018,Uninsured,6,4.0,66.67
+Follow-up within 30 days of discharge,higher is better,2019,All,361,157.0,43.49
+Follow-up within 30 days of discharge,higher is better,2019,Commercial,78,32.0,41.03
+Follow-up within 30 days of discharge,higher is better,2019,Dual eligible,46,18.0,39.13
+Follow-up within 30 days of discharge,higher is better,2019,Medicaid,26,8.0,30.77
+Follow-up within 30 days of discharge,higher is better,2019,Medicare,196,94.0,47.96
+Follow-up within 30 days of discharge,higher is better,2019,Uninsured,15,5.0,33.33
+Follow-up within 30 days of discharge,higher is better,2020,All,535,209.0,39.07
+Follow-up within 30 days of discharge,higher is better,2020,Commercial,114,29.0,25.44
+Follow-up within 30 days of discharge,higher is better,2020,Dual eligible,50,26.0,52.0
+Follow-up within 30 days of discharge,higher is better,2020,Medicaid,38,17.0,44.74
+Follow-up within 30 days of discharge,higher is better,2020,Medicare,311,129.0,41.48
+Follow-up within 30 days of discharge,higher is better,2020,Uninsured,22,8.0,36.36
+Follow-up within 30 days of discharge,higher is better,2021,All,491,215.0,43.79
+Follow-up within 30 days of discharge,higher is better,2021,Commercial,121,41.0,33.88
+Follow-up within 30 days of discharge,higher is better,2021,Dual eligible,52,24.0,46.15
+Follow-up within 30 days of discharge,higher is better,2021,Medicaid,34,10.0,29.41
+Follow-up within 30 days of discharge,higher is better,2021,Medicare,264,132.0,50.0
+Follow-up within 30 days of discharge,higher is better,2021,Uninsured,20,8.0,40.0
+Follow-up within 30 days of discharge,higher is better,2022,All,344,144.0,41.86
+Follow-up within 30 days of discharge,higher is better,2022,Commercial,79,24.0,30.38
+Follow-up within 30 days of discharge,higher is better,2022,Dual eligible,36,15.0,41.67
+Follow-up within 30 days of discharge,higher is better,2022,Medicaid,24,6.0,25.0
+Follow-up within 30 days of discharge,higher is better,2022,Medicare,191,92.0,48.17
+Follow-up within 30 days of discharge,higher is better,2022,Uninsured,14,7.0,50.0
+Follow-up within 30 days of discharge,higher is better,2023,All,391,159.0,40.66
+Follow-up within 30 days of discharge,higher is better,2023,Commercial,79,25.0,31.65
+Follow-up within 30 days of discharge,higher is better,2023,Dual eligible,44,16.0,36.36
+Follow-up within 30 days of discharge,higher is better,2023,Medicaid,18,8.0,44.44
+Follow-up within 30 days of discharge,higher is better,2023,Medicare,238,103.0,43.28
+Follow-up within 30 days of discharge,higher is better,2023,Uninsured,12,7.0,58.33
+Follow-up within 30 days of discharge,higher is better,2024,All,349,157.0,44.99
+Follow-up within 30 days of discharge,higher is better,2024,Commercial,71,24.0,33.8
+Follow-up within 30 days of discharge,higher is better,2024,Dual eligible,46,25.0,54.35
+Follow-up within 30 days of discharge,higher is better,2024,Medicaid,20,6.0,30.0
+Follow-up within 30 days of discharge,higher is better,2024,Medicare,202,99.0,49.01
+Follow-up within 30 days of discharge,higher is better,2024,Uninsured,10,3.0,30.0
+Follow-up within 30 days of discharge,higher is better,2025,All,354,131.0,37.01
+Follow-up within 30 days of discharge,higher is better,2025,Commercial,72,13.0,18.06
+Follow-up within 30 days of discharge,higher is better,2025,Dual eligible,40,16.0,40.0
+Follow-up within 30 days of discharge,higher is better,2025,Medicaid,24,6.0,25.0
+Follow-up within 30 days of discharge,higher is better,2025,Medicare,207,91.0,43.96
+Follow-up within 30 days of discharge,higher is better,2025,Uninsured,11,5.0,45.45
+Follow-up within 30 days of discharge,higher is better,2026,All,288,110.0,38.19
+Follow-up within 30 days of discharge,higher is better,2026,Commercial,53,10.0,18.87
+Follow-up within 30 days of discharge,higher is better,2026,Dual eligible,33,11.0,33.33
+Follow-up within 30 days of discharge,higher is better,2026,Medicaid,22,7.0,31.82
+Follow-up within 30 days of discharge,higher is better,2026,Medicare,172,79.0,45.93
 Follow-up within 30 days of discharge,higher is better,2026,Uninsured,8,3.0,37.5
-Follow-up within 7 days of discharge,higher is better,2017,All,374,87.0,23.26
-Follow-up within 7 days of discharge,higher is better,2017,Commercial,84,15.0,17.86
-Follow-up within 7 days of discharge,higher is better,2017,Dual eligible,40,9.0,22.5
-Follow-up within 7 days of discharge,higher is better,2017,Medicaid,14,4.0,28.57
-Follow-up within 7 days of discharge,higher is better,2017,Medicare,221,58.0,26.24
-Follow-up within 7 days of discharge,higher is better,2017,Uninsured,15,1.0,6.67
-Follow-up within 7 days of discharge,higher is better,2018,All,388,90.0,23.2
-Follow-up within 7 days of discharge,higher is better,2018,Commercial,69,6.0,8.7
-Follow-up within 7 days of discharge,higher is better,2018,Dual eligible,52,13.0,25.0
-Follow-up within 7 days of discharge,higher is better,2018,Medicaid,20,2.0,10.0
-Follow-up within 7 days of discharge,higher is better,2018,Medicare,232,69.0,29.74
-Follow-up within 7 days of discharge,higher is better,2018,Uninsured,15,0.0,0.0
-Follow-up within 7 days of discharge,higher is better,2019,All,412,101.0,24.51
-Follow-up within 7 days of discharge,higher is better,2019,Commercial,75,6.0,8.0
-Follow-up within 7 days of discharge,higher is better,2019,Dual eligible,47,21.0,44.68
-Follow-up within 7 days of discharge,higher is better,2019,Medicaid,23,8.0,34.78
-Follow-up within 7 days of discharge,higher is better,2019,Medicare,255,65.0,25.49
-Follow-up within 7 days of discharge,higher is better,2019,Uninsured,12,1.0,8.33
-Follow-up within 7 days of discharge,higher is better,2020,All,517,98.0,18.96
-Follow-up within 7 days of discharge,higher is better,2020,Commercial,133,8.0,6.02
-Follow-up within 7 days of discharge,higher is better,2020,Dual eligible,51,16.0,31.37
-Follow-up within 7 days of discharge,higher is better,2020,Medicaid,49,4.0,8.16
-Follow-up within 7 days of discharge,higher is better,2020,Medicare,260,69.0,26.54
-Follow-up within 7 days of discharge,higher is better,2020,Uninsured,24,1.0,4.17
-Follow-up within 7 days of discharge,higher is better,2021,All,460,119.0,25.87
-Follow-up within 7 days of discharge,higher is better,2021,Commercial,112,17.0,15.18
-Follow-up within 7 days of discharge,higher is better,2021,Dual eligible,36,11.0,30.56
-Follow-up within 7 days of discharge,higher is better,2021,Medicaid,25,4.0,16.0
-Follow-up within 7 days of discharge,higher is better,2021,Medicare,264,83.0,31.44
-Follow-up within 7 days of discharge,higher is better,2021,Uninsured,23,4.0,17.39
-Follow-up within 7 days of discharge,higher is better,2022,All,397,100.0,25.19
-Follow-up within 7 days of discharge,higher is better,2022,Commercial,73,9.0,12.33
-Follow-up within 7 days of discharge,higher is better,2022,Dual eligible,45,13.0,28.89
-Follow-up within 7 days of discharge,higher is better,2022,Medicaid,33,6.0,18.18
-Follow-up within 7 days of discharge,higher is better,2022,Medicare,233,70.0,30.04
-Follow-up within 7 days of discharge,higher is better,2022,Uninsured,13,2.0,15.38
-Follow-up within 7 days of discharge,higher is better,2023,All,399,99.0,24.81
-Follow-up within 7 days of discharge,higher is better,2023,Commercial,89,13.0,14.61
-Follow-up within 7 days of discharge,higher is better,2023,Dual eligible,54,18.0,33.33
-Follow-up within 7 days of discharge,higher is better,2023,Medicaid,27,2.0,7.41
-Follow-up within 7 days of discharge,higher is better,2023,Medicare,219,65.0,29.68
-Follow-up within 7 days of discharge,higher is better,2023,Uninsured,10,1.0,10.0
-Follow-up within 7 days of discharge,higher is better,2024,All,358,93.0,25.98
-Follow-up within 7 days of discharge,higher is better,2024,Commercial,59,8.0,13.56
-Follow-up within 7 days of discharge,higher is better,2024,Dual eligible,40,10.0,25.0
-Follow-up within 7 days of discharge,higher is better,2024,Medicaid,24,4.0,16.67
-Follow-up within 7 days of discharge,higher is better,2024,Medicare,223,70.0,31.39
-Follow-up within 7 days of discharge,higher is better,2024,Uninsured,12,1.0,8.33
-Follow-up within 7 days of discharge,higher is better,2025,All,393,105.0,26.72
-Follow-up within 7 days of discharge,higher is better,2025,Commercial,71,12.0,16.9
-Follow-up within 7 days of discharge,higher is better,2025,Dual eligible,48,15.0,31.25
-Follow-up within 7 days of discharge,higher is better,2025,Medicaid,30,5.0,16.67
-Follow-up within 7 days of discharge,higher is better,2025,Medicare,231,72.0,31.17
-Follow-up within 7 days of discharge,higher is better,2025,Uninsured,13,1.0,7.69
-Follow-up within 7 days of discharge,higher is better,2026,All,304,75.0,24.67
-Follow-up within 7 days of discharge,higher is better,2026,Commercial,59,7.0,11.86
-Follow-up within 7 days of discharge,higher is better,2026,Dual eligible,43,11.0,25.58
-Follow-up within 7 days of discharge,higher is better,2026,Medicaid,14,3.0,21.43
-Follow-up within 7 days of discharge,higher is better,2026,Medicare,180,54.0,30.0
-Follow-up within 7 days of discharge,higher is better,2026,Uninsured,8,0.0,0.0
+Follow-up within 7 days of discharge,higher is better,2017,All,416,97.0,23.32
+Follow-up within 7 days of discharge,higher is better,2017,Commercial,99,11.0,11.11
+Follow-up within 7 days of discharge,higher is better,2017,Dual eligible,37,7.0,18.92
+Follow-up within 7 days of discharge,higher is better,2017,Medicaid,29,5.0,17.24
+Follow-up within 7 days of discharge,higher is better,2017,Medicare,238,73.0,30.67
+Follow-up within 7 days of discharge,higher is better,2017,Uninsured,13,1.0,7.69
+Follow-up within 7 days of discharge,higher is better,2018,All,372,87.0,23.39
+Follow-up within 7 days of discharge,higher is better,2018,Commercial,96,7.0,7.29
+Follow-up within 7 days of discharge,higher is better,2018,Dual eligible,27,9.0,33.33
+Follow-up within 7 days of discharge,higher is better,2018,Medicaid,28,1.0,3.57
+Follow-up within 7 days of discharge,higher is better,2018,Medicare,215,70.0,32.56
+Follow-up within 7 days of discharge,higher is better,2018,Uninsured,6,0.0,0.0
+Follow-up within 7 days of discharge,higher is better,2019,All,361,78.0,21.61
+Follow-up within 7 days of discharge,higher is better,2019,Commercial,78,6.0,7.69
+Follow-up within 7 days of discharge,higher is better,2019,Dual eligible,46,7.0,15.22
+Follow-up within 7 days of discharge,higher is better,2019,Medicaid,26,3.0,11.54
+Follow-up within 7 days of discharge,higher is better,2019,Medicare,196,61.0,31.12
+Follow-up within 7 days of discharge,higher is better,2019,Uninsured,15,1.0,6.67
+Follow-up within 7 days of discharge,higher is better,2020,All,535,106.0,19.81
+Follow-up within 7 days of discharge,higher is better,2020,Commercial,114,6.0,5.26
+Follow-up within 7 days of discharge,higher is better,2020,Dual eligible,50,16.0,32.0
+Follow-up within 7 days of discharge,higher is better,2020,Medicaid,38,7.0,18.42
+Follow-up within 7 days of discharge,higher is better,2020,Medicare,311,73.0,23.47
+Follow-up within 7 days of discharge,higher is better,2020,Uninsured,22,4.0,18.18
+Follow-up within 7 days of discharge,higher is better,2021,All,491,104.0,21.18
+Follow-up within 7 days of discharge,higher is better,2021,Commercial,121,8.0,6.61
+Follow-up within 7 days of discharge,higher is better,2021,Dual eligible,52,13.0,25.0
+Follow-up within 7 days of discharge,higher is better,2021,Medicaid,34,4.0,11.76
+Follow-up within 7 days of discharge,higher is better,2021,Medicare,264,77.0,29.17
+Follow-up within 7 days of discharge,higher is better,2021,Uninsured,20,2.0,10.0
+Follow-up within 7 days of discharge,higher is better,2022,All,344,81.0,23.55
+Follow-up within 7 days of discharge,higher is better,2022,Commercial,79,11.0,13.92
+Follow-up within 7 days of discharge,higher is better,2022,Dual eligible,36,8.0,22.22
+Follow-up within 7 days of discharge,higher is better,2022,Medicaid,24,1.0,4.17
+Follow-up within 7 days of discharge,higher is better,2022,Medicare,191,57.0,29.84
+Follow-up within 7 days of discharge,higher is better,2022,Uninsured,14,4.0,28.57
+Follow-up within 7 days of discharge,higher is better,2023,All,391,96.0,24.55
+Follow-up within 7 days of discharge,higher is better,2023,Commercial,79,10.0,12.66
+Follow-up within 7 days of discharge,higher is better,2023,Dual eligible,44,11.0,25.0
+Follow-up within 7 days of discharge,higher is better,2023,Medicaid,18,4.0,22.22
+Follow-up within 7 days of discharge,higher is better,2023,Medicare,238,69.0,28.99
+Follow-up within 7 days of discharge,higher is better,2023,Uninsured,12,2.0,16.67
+Follow-up within 7 days of discharge,higher is better,2024,All,349,81.0,23.21
+Follow-up within 7 days of discharge,higher is better,2024,Commercial,71,5.0,7.04
+Follow-up within 7 days of discharge,higher is better,2024,Dual eligible,46,16.0,34.78
+Follow-up within 7 days of discharge,higher is better,2024,Medicaid,20,1.0,5.0
+Follow-up within 7 days of discharge,higher is better,2024,Medicare,202,58.0,28.71
+Follow-up within 7 days of discharge,higher is better,2024,Uninsured,10,1.0,10.0
+Follow-up within 7 days of discharge,higher is better,2025,All,354,84.0,23.73
+Follow-up within 7 days of discharge,higher is better,2025,Commercial,72,7.0,9.72
+Follow-up within 7 days of discharge,higher is better,2025,Dual eligible,40,9.0,22.5
+Follow-up within 7 days of discharge,higher is better,2025,Medicaid,24,4.0,16.67
+Follow-up within 7 days of discharge,higher is better,2025,Medicare,207,60.0,28.99
+Follow-up within 7 days of discharge,higher is better,2025,Uninsured,11,4.0,36.36
+Follow-up within 7 days of discharge,higher is better,2026,All,288,60.0,20.83
+Follow-up within 7 days of discharge,higher is better,2026,Commercial,53,3.0,5.66
+Follow-up within 7 days of discharge,higher is better,2026,Dual eligible,33,7.0,21.21
+Follow-up within 7 days of discharge,higher is better,2026,Medicaid,22,2.0,9.09
+Follow-up within 7 days of discharge,higher is better,2026,Medicare,172,47.0,27.33
+Follow-up within 7 days of discharge,higher is better,2026,Uninsured,8,1.0,12.5

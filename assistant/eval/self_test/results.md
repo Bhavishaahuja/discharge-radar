@@ -1,6 +1,6 @@
 # Ask-the-data eval: self-test (gold queries, no model)
 
-Run 2026-12-17T17:26:41
+Run 2026-12-17T19:11:56
 
 - **questions**: 22
 - **answer accuracy**: 22/22
