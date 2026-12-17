@@ -1,0 +1,67 @@
+snomed_code,snomed_description,icd10_code,icd10_description,condition_group,service_line,admission_type,cms_measure
+88805009,Chronic congestive heart failure,I50.9,"Heart failure, unspecified",Heart failure,Cardiology,acute,READM-30-HF-HRRP
+84114007,Heart failure,I50.9,"Heart failure, unspecified",Heart failure,Cardiology,acute,READM-30-HF-HRRP
+22298006,Myocardial infarction,I21.9,"Acute myocardial infarction, unspecified",Acute MI,Cardiology,acute,READM-30-AMI-HRRP
+401314000,Acute non-ST segment elevation myocardial infarction,I21.4,NSTEMI,Acute MI,Cardiology,acute,READM-30-AMI-HRRP
+401303003,Acute ST segment elevation myocardial infarction,I21.3,"STEMI of unspecified site",Acute MI,Cardiology,acute,READM-30-AMI-HRRP
+4557003,Preinfarction syndrome,I20.0,Unstable angina,Acute MI,Cardiology,acute,READM-30-AMI-HRRP
+274531002,Abnormal findings diagnostic imaging heart+coronary circulation,R93.1,"Abnormal findings on imaging of heart and coronary circulation",Cardiac workup,Cardiology,planned_procedure,
+399261000,History of coronary artery bypass grafting,Z95.1,Presence of aortocoronary bypass graft,Cardiac surgery (CABG),Cardiac Surgery,planned_procedure,READM-30-CABG-HRRP
+1231000119100,History of aortic valve replacement,Z95.2,Presence of prosthetic heart valve,Cardiac surgery (valve),Cardiac Surgery,planned_procedure,
+60573004,Aortic valve stenosis,I35.0,Nonrheumatic aortic valve stenosis,Cardiac surgery (valve),Cardiac Surgery,planned_procedure,
+60234000,Aortic valve regurgitation,I35.1,Nonrheumatic aortic valve insufficiency,Cardiac surgery (valve),Cardiac Surgery,planned_procedure,
+230690007,Cerebrovascular accident,I63.9,"Cerebral infarction, unspecified",Stroke,Neurology,acute,
+233604007,Pneumonia,J18.9,"Pneumonia, unspecified organism",Pneumonia,Pulmonology,acute,READM-30-PN-HRRP
+840539006,COVID-19,U07.1,COVID-19,COVID-19,Infectious Disease,acute,
+185086009,Chronic obstructive bronchitis,J44.9,"Chronic obstructive pulmonary disease, unspecified",COPD,Pulmonology,acute,READM-30-COPD-HRRP
+87433001,Pulmonary emphysema,J43.9,"Emphysema, unspecified",COPD,Pulmonology,acute,READM-30-COPD-HRRP
+195967001,Asthma,J45.909,"Unspecified asthma, uncomplicated",Asthma,Pulmonology,acute,
+233678006,Childhood asthma,J45.909,"Unspecified asthma, uncomplicated",Asthma,Pulmonology,acute,
+91302008,Sepsis,A41.9,"Sepsis, unspecified organism",Sepsis,Infectious Disease,acute,
+307426000,Acute infective cystitis,N30.00,Acute cystitis without hematuria,Kidney & urinary,Nephrology,acute,
+45816000,Pyelonephritis,N12,Tubulo-interstitial nephritis,Kidney & urinary,Nephrology,acute,
+698306007,Awaiting transplantation of kidney,Z76.82,Awaiting organ transplant status,Transplant,Transplant,transplant,
+698303004,Awaiting transplantation of bone marrow,Z76.82,Awaiting organ transplant status,Transplant,Transplant,transplant,
+424132000,Non-small cell carcinoma of lung TNM stage 1,C34.90,Malignant neoplasm of unspecified part of bronchus or lung,Lung cancer,Oncology,oncology_treatment,
+67811000119102,Primary small cell malignant neoplasm of lung TNM stage 1,C34.90,Malignant neoplasm of unspecified part of bronchus or lung,Lung cancer,Oncology,oncology_treatment,
+162573006,Suspected lung cancer,Z03.89,Encounter for observation for other suspected diseases ruled out,Lung cancer,Oncology,acute,
+254837009,Malignant neoplasm of breast,C50.919,Malignant neoplasm of unspecified site of unspecified female breast,Other cancer,Oncology,oncology_treatment,
+109838007,Overlapping malignant neoplasm of colon,C18.8,Malignant neoplasm of overlapping sites of colon,Other cancer,Oncology,oncology_treatment,
+363406005,Malignant neoplasm of colon,C18.9,"Malignant neoplasm of colon, unspecified",Other cancer,Oncology,oncology_treatment,
+93761005,Primary malignant neoplasm of colon,C18.9,"Malignant neoplasm of colon, unspecified",Other cancer,Oncology,oncology_treatment,
+94260004,Metastatic malignant neoplasm to colon,C78.5,Secondary malignant neoplasm of large intestine,Other cancer,Oncology,oncology_treatment,
+93143009,Leukemia disease,C95.90,"Leukemia, unspecified, not in remission",Other cancer,Oncology,oncology_treatment,
+91861009,Acute myeloid leukemia,C92.00,"Acute myeloblastic leukemia, not in remission",Other cancer,Oncology,oncology_treatment,
+109989006,Multiple myeloma,C90.00,Multiple myeloma not in remission,Other cancer,Oncology,oncology_treatment,
+74400008,Appendicitis,K37,Unspecified appendicitis,General surgery,General Surgery,acute,
+65275009,Acute cholecystitis,K81.0,Acute cholecystitis,General surgery,General Surgery,acute,
+161679004,History of artificial joint,Z96.60,Presence of unspecified orthopedic joint implant,Orthopedic surgery,Orthopedics,planned_procedure,READM-30-HIP-KNEE-HRRP
+30832001,Rupture of patellar tendon,S76.119A,Strain of unspecified quadriceps muscle/tendon,Orthopedic surgery,Orthopedics,acute,
+444470001,Injury of anterior cruciate ligament,S83.519A,Sprain of anterior cruciate ligament of unspecified knee,Orthopedic surgery,Orthopedics,acute,
+444448004,Injury of medial collateral ligament of knee,S83.419A,Sprain of medial collateral ligament of unspecified knee,Orthopedic surgery,Orthopedics,acute,
+307731004,Injury of tendon of the rotator cuff of shoulder,S46.019A,Strain of rotator cuff of unspecified shoulder,Orthopedic surgery,Orthopedics,acute,
+125601008,Injury of knee,S89.90XA,Unspecified injury of unspecified lower leg,Injury & trauma,Trauma,acute,
+125605004,Fracture of bone,T14.8XXA,Other injury of unspecified body region,Injury & trauma,Trauma,acute,
+312608009,Laceration - injury,T14.8XXA,Other injury of unspecified body region,Injury & trauma,Trauma,acute,
+384709000,Sprain,T14.8XXA,Other injury of unspecified body region,Injury & trauma,Trauma,acute,
+110030002,Concussion injury of brain,S06.0X0A,Concussion without loss of consciousness,Injury & trauma,Trauma,acute,
+90460009,Injury of neck,S19.9XXA,Unspecified injury of neck,Injury & trauma,Trauma,acute,
+48333001,Burn injury,T30.0,"Burn of unspecified body region, unspecified degree",Injury & trauma,Trauma,acute,
+283545005,Gunshot wound,W34.00XA,Accidental discharge from unspecified firearm,Injury & trauma,Trauma,acute,
+81629009,Traumatic dislocation of temporomandibular joint,S03.0XXA,Dislocation of jaw,Injury & trauma,Trauma,acute,
+262521009,Traumatic injury of spinal cord and/or vertebral column,S34.109A,Unspecified injury to unspecified level of lumbar spinal cord,Injury & trauma,Trauma,acute,
+263172003,Fracture of mandible,S02.609A,Fracture of mandible,Injury & trauma,Trauma,acute,
+6525002,Dependent drug abuse,F19.20,"Other psychoactive substance dependence, uncomplicated",Substance use,Behavioral Health,psych_rehab,
+1149222004,Overdose,T50.901A,"Poisoning by unspecified drugs, accidental",Overdose,Behavioral Health,acute,
+72892002,Normal pregnancy,Z34.90,"Encounter for supervision of normal pregnancy, unspecified",Obstetric,Obstetrics,obstetric,
+79586000,Tubal pregnancy,O00.10,Tubal pregnancy without intrauterine pregnancy,Obstetric,Obstetrics,acute,
+183996000,Sterilization requested,Z30.2,Encounter for sterilization,Obstetric,Obstetrics,planned_procedure,
+128613002,Seizure disorder,G40.909,"Epilepsy, unspecified",Neurology,Neurology,acute,
+124171000119105,Chronic intractable migraine without aura,G43.719,"Chronic migraine without aura, intractable",Neurology,Neurology,acute,
+39898005,Sleep disorder,G47.9,"Sleep disorder, unspecified",Sleep study,Neurology,planned_procedure,
+82423001,Chronic pain,G89.29,Other chronic pain,Other medical,Internal Medicine,acute,
+95417003,Primary fibromyalgia syndrome,M79.7,Fibromyalgia,Other medical,Internal Medicine,acute,
+241929008,Acute allergic reaction,T78.40XA,"Allergy, unspecified",Other medical,Internal Medicine,acute,
+196416002,Impacted molars,K01.1,Impacted teeth,Other medical,Internal Medicine,acute,
+414667000,Meningomyelocele,Q05.9,"Spina bifida, unspecified",Other medical,Internal Medicine,acute,
+368581000119106,Neuropathy due to type 2 diabetes mellitus,E11.40,Type 2 diabetes mellitus with diabetic neuropathy,Diabetes,Internal Medicine,acute,
