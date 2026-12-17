@@ -13,7 +13,7 @@ what to do about each.
 
 | Piece | Where | What it does |
 |---|---|---|
-| Data | `etl/` | 22,248 synthetic Illinois patients from [Synthea](https://github.com/synthetichealth/synthea), plus CMS Care Compare *Hospital Readmissions Reduction Program* (FY2026, 18,330 hospital-measure rows) for real benchmarks. Loaded into DuckDB. |
+| Data | `etl/` | 22,122 synthetic Illinois patients from [Synthea](https://github.com/synthetichealth/synthea), plus CMS Care Compare *Hospital Readmissions Reduction Program* (FY2026, 18,330 hospital-measure rows) for real benchmarks. Loaded into DuckDB. |
 | SQL layer | [`sql/views/`](sql/views) · [data dictionary](docs/data_dictionary.md) | 13 views: encounters, inpatient stays, index admissions, 30-day readmissions, length of stay, cost per encounter, readmission rates, two HEDIS-style measures (diabetes HbA1c testing/control, follow-up after discharge), department outliers (observed vs expected), CMS benchmark. |
 | Dashboard | [`dashboard/`](dashboard) | Aggregate CSV extracts and a [Power BI / Tableau build guide](dashboard/BUILD_GUIDE.md) with DAX measures and page layout: readmission rate by condition, payer and age group, department outliers, trend over time. |
 | Model | [`model/report.md`](model/report.md) | Readmission risk score framed as "who gets a follow-up call first", with a confusion matrix explained in plain words. |
@@ -22,12 +22,12 @@ what to do about each.
 
 ## Results at a glance
 
-- **4,189** adult index discharges (2017-2026), **127** unplanned 30-day readmissions: **3.0%**.
-- Heart failure and valve surgery: **32% of discharges, 84% of readmissions, 75% of readmission cost**.
-  Cardiology is the only department above expected (O/E 1.48, z = 3.7).
-- Risk model (logistic regression, trained on 2017-2023, tested on 2024-2026): AUC 0.83. Calling the top 20%
-  reaches **67% of readmissions**, 3.3× random.
-- Against CMS: our 65+ heart failure rate (6.2%) is below **every** U.S. hospital (national median 19.3%).
+- **4,060** adult index discharges (2017-2026), **110** unplanned 30-day readmissions: **2.7%**.
+- Heart failure and valve surgery: **29% of discharges, 75% of readmissions, 75% of readmission cost**.
+  Cardiology is the only department above expected (O/E 1.37, z = 2.6).
+- Risk model (logistic regression, trained on 2017-2023, tested on 2024-2026): AUC 0.88. Calling the top 20%
+  reaches **81% of readmissions**, 4.0× random.
+- Against CMS: our 65+ heart failure rate (6.1%) is below **every** U.S. hospital (national median 19.3%).
   That is a finding about the data, not about quality. See below and memo finding 1.
 
 ## How the readmission measure works
@@ -78,7 +78,7 @@ no Claude API key, so no model score is claimed here yet.
 
 ```bash
 pip install -r requirements.txt
-make data        # Synthea (Java 17+, ~40 min, ~11 GB) + CMS download
+make data        # Synthea v4.0.0, SHA-256 checked (Java 17+, ~40 min, ~11 GB) + CMS download
 make all         # warehouse, model, dashboard extracts, data dictionary, tests
 ```
 
@@ -87,10 +87,11 @@ make all         # warehouse, model, dashboard extracts, data dictionary, tests
 - **Synthetic data.** Synthea rarely simulates complications after discharge, so unplanned readmissions are far
   rarer than in real hospitals (3% vs ~15%). Rates are useful for building and testing the pipeline, not as
   clinical evidence. The CMS benchmark view exists partly to make this visible.
-- **Coding.** Synthea codes diagnoses in SNOMED CT. ICD-10-CM codes come from a hand-curated crosswalk for the 66
+- **Coding.** Synthea codes diagnoses in SNOMED CT. ICD-10-CM codes come from a hand-curated crosswalk for the 75
   reason codes on inpatient and ED encounters ([`ref/condition_crosswalk.csv`](ref/condition_crosswalk.csv)).
-  Procedures are SNOMED CT, not CPT: CPT is licensed by the AMA and no free generator includes it.
-- **One dominant facility.** Synthea routes about 72% of inpatient stays to a single facility, so outliers are
+  Procedures are SNOMED CT (dental ones CDT), not CPT: CPT is licensed by the AMA and no free generator includes it.
+  Dental visits that Synthea files as inpatient encounters are left out of the stay counts.
+- **One dominant facility.** Synthea routes about 71% of index discharges, and every cardiac one, to a single facility, so outliers are
   analyzed by department across the system. The hospital-level rows exist, but nearly all are "too few cases".
 - **Follow-up confounding.** Patients seen within 7 days readmit more often, within every condition, because
   follow-up visits and readmissions come from the same simulated disease pathway. Treat it as correlation only.
