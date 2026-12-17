@@ -31,6 +31,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "model"
 TEST_FROM = "2024-01-01"      # discharges on/after this date are the hold-out test set
 CALL_CAPACITY = 0.20          # the care team can call the top 20% of discharges
+MIN_AUC_GAIN = 0.02           # boosted trees must beat logistic regression by this much AUC to replace it
 
 FEATURES_SQL = """
 with idx as (select * from mart.v_readmissions_30d),
@@ -282,8 +283,8 @@ def main() -> None:
         m = build(kind).fit(train[X], train[y])
         p = m.predict_proba(test[X])[:, 1]
         results[kind] = dict(model=m, p=p, auc=roc_auc_score(test[y], p), ap=average_precision_score(test[y], p))
-    # Prefer the explainable model unless the boosted trees are clearly better: the 95% bootstrap
-    # interval of the AUC difference must sit above zero. With few test positives it rarely does.
+    # Keep the explainable model unless the boosted trees are better by a margin that matters AND that is
+    # not noise: the AUC gain must be at least MIN_AUC_GAIN and its 95% bootstrap interval must exclude zero.
     rng = np.random.default_rng(0)
     yt_all, diffs = test[y].to_numpy(), []
     for _ in range(1000):
@@ -293,7 +294,8 @@ def main() -> None:
         diffs.append(roc_auc_score(yt_all[i], results["gradient_boosting"]["p"][i])
                      - roc_auc_score(yt_all[i], results["logistic"]["p"][i]))
     auc_diff_ci = [float(np.percentile(diffs, 2.5)), float(np.percentile(diffs, 97.5))]
-    chosen = "gradient_boosting" if auc_diff_ci[0] > 0 else "logistic"
+    auc_gain = results["gradient_boosting"]["auc"] - results["logistic"]["auc"]
+    chosen = "gradient_boosting" if auc_gain >= MIN_AUC_GAIN and auc_diff_ci[0] > 0 else "logistic"
     best = results[chosen]
     yt = test[y].to_numpy()
     c = confusion_at_capacity(yt, best["p"], CALL_CAPACITY)
@@ -332,7 +334,8 @@ def main() -> None:
     metrics = dict(
         chosen_model=chosen, test_from=TEST_FROM, call_capacity=CALL_CAPACITY,
         n_train=len(train), n_test=len(test), train_positives=int(train[y].sum()), test_positives=int(yt.sum()),
-        test_base_rate=float(yt.mean()), auc_diff_gb_minus_lr_ci95=[round(v, 3) for v in auc_diff_ci],
+        test_base_rate=float(yt.mean()), min_auc_gain=MIN_AUC_GAIN, auc_gain_gb_minus_lr=round(auc_gain, 3),
+        auc_diff_gb_minus_lr_ci95=[round(v, 3) for v in auc_diff_ci],
         auc={k: round(v["auc"], 3) for k, v in results.items()},
         avg_precision={k: round(v["ap"], 3) for k, v in results.items()},
         at_capacity=c, curve=curve.to_dict(orient="records"),
@@ -397,6 +400,30 @@ def fairness_text(f: pd.DataFrame) -> str:
     return "".join(parts)
 
 
+def model_text(m: dict) -> str:
+    """Which model was chosen and why, stated against the selection rule."""
+    gain, (lo, hi) = m["auc_gain_gb_minus_lr"], m["auc_diff_gb_minus_lr_ci95"]
+    rule = (f"*Selection rule, fixed before looking at the test set:* keep logistic regression, whose every weight can "
+            f"be explained to a nurse manager, unless gradient-boosted trees beat it by at least "
+            f"{m['min_auc_gain']:.2f} AUC on the test set **and** the 95% bootstrap interval of that gain excludes zero.")
+    ci = f"{lo:+.3f} to {hi:+.3f}"
+    if m["chosen_model"] == "gradient_boosting":
+        verdict = (f"gradient-boosted trees. They beat logistic regression by {gain:.3f} AUC (95% interval {ci}), "
+                   "which clears both bars.")
+    else:
+        if gain <= 0:
+            verdict = (f"logistic regression. Gradient-boosted trees did not beat it (AUC gain {gain:+.3f}, "
+                       f"95% interval {ci}).")
+        else:
+            why = []
+            if gain < m["min_auc_gain"]:
+                why.append(f"the gain ({gain:+.3f} AUC) is below the {m['min_auc_gain']:.2f} bar")
+            if lo <= 0:
+                why.append(f"its 95% interval ({ci}) includes zero, so it may be noise")
+            verdict = f"logistic regression. Gradient-boosted trees scored a little higher, but {' and '.join(why)}."
+    return verdict + "\n\n" + rule
+
+
 def write_report(m: dict, coefs: pd.DataFrame, fairness: pd.DataFrame) -> None:
     c = m["at_capacity"]
     lift = c["recall"] / m["call_capacity"]
@@ -420,7 +447,7 @@ def write_report(m: dict, coefs: pd.DataFrame, fairness: pd.DataFrame) -> None:
 {m['test_base_rate']:.1%} base rate). Training on the past and testing on the most recent period mirrors
 how the score would actually be used. Only information available at discharge is used.
 
-**Model:** {('logistic regression. Gradient-boosted trees scored a little higher, but the 95% bootstrap interval for the difference in AUC (' + str(m['auc_diff_gb_minus_lr_ci95'][0]) + ' to ' + str(m['auc_diff_gb_minus_lr_ci95'][1]) + ') includes zero, so the gain may be noise. Logistic regression wins the tie because every weight can be explained to a nurse manager' if m['chosen_model'] == 'logistic' else 'gradient-boosted trees (clearly more accurate: the 95% bootstrap interval of the AUC gain, ' + str(m['auc_diff_gb_minus_lr_ci95']) + ', excludes zero)')}.
+**Model:** {model_text(m)}
 
 | | Logistic regression | Gradient-boosted trees |
 |---|---|---|
@@ -474,7 +501,7 @@ Race and ethnicity are not model inputs; they were joined on only for this check
 |---|---|---|---|---|---|---|
 {frows}
 
-\* Every (or no) readmission in the group was called, so the bootstrap interval collapses to a single point;
+\\* Every (or no) readmission in the group was called, so the bootstrap interval collapses to a single point;
 the Wilson interval is shown instead. Group labels for race and ethnicity are as Synthea records them.
 
 ## Limits

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "run_at": "2026-12-17T17:26:41",
+    "run_at": "2026-12-17T19:11:56",
     "mode": "self-test (gold queries, no model)",
     "questions": 22,
     "answer_accuracy": "22/22",
