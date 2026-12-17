@@ -1,0 +1,23 @@
+{
+  "name": "Discharge Radar",
+  "dataColors": ["#257de0", "#b8b8b8", "#191919", "#666666", "#9cc4f0", "#d9d9d9"],
+  "background": "#ffffff",
+  "foreground": "#191919",
+  "tableAccent": "#257de0",
+  "good": "#257de0",
+  "neutral": "#b8b8b8",
+  "bad": "#257de0",
+  "textClasses": {
+    "title":    { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#191919" },
+    "callout":  { "fontFace": "Segoe UI Semibold", "fontSize": 32, "color": "#191919" },
+    "label":    { "fontFace": "Segoe UI", "fontSize": 10, "color": "#666666" },
+    "header":   { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#191919" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+      "border": [{ "show": false }],
+      "dropShadow": [{ "show": false }],
+      "valueAxis": [{ "gridlineColor": { "solid": { "color": "#eeeeee" } } }]
+    } }
+  }
+}
