@@ -1,0 +1,32 @@
+// Paste into Power BI Desktop: Modeling > New table (Calendar), then New measure for each block below,
+// with readmission_fact_monthly selected as the home table. Same definitions as BUILD_GUIDE.md step 2-3.
+
+Calendar =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2017, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month", FORMAT ( [Date], "MMM yyyy" ),
+    "MonthStart", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 )
+)
+
+Index Admissions = SUM ( readmission_fact_monthly[index_admissions] )
+
+Readmissions = SUM ( readmission_fact_monthly[readmissions] )
+
+Readmission Rate = DIVIDE ( [Readmissions], [Index Admissions] )
+
+Acute Return Rate = DIVIDE ( SUM ( readmission_fact_monthly[acute_returns] ), [Index Admissions] )
+
+Avg LOS (days) = DIVIDE ( SUM ( readmission_fact_monthly[total_los_days] ), [Index Admissions] )
+
+Readmission Cost = SUM ( readmission_fact_monthly[total_readmission_cost] )
+
+Rate (12-mo rolling) =
+VAR EndDate = MAX ( 'Calendar'[Date] )
+RETURN
+    CALCULATE ( [Readmission Rate], DATESINPERIOD ( 'Calendar'[Date], EndDate, -12, MONTH ) )
+
+Small cell = IF ( [Index Admissions] < 11, "n < 11", FORMAT ( [Readmission Rate], "0.0%" ) )
+
+// Optional: color for the department O/E bar (Format > Bars > fx > Field value)
+OE Bar Color = IF ( SELECTEDVALUE ( department_outliers[outlier_flag] ) = "Higher than expected", "#257de0", "#b8b8b8" )
