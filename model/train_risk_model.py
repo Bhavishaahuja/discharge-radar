@@ -4,7 +4,8 @@
 
 Uses only what is known on the day of discharge (no follow-up visits, no post-discharge data).
 Trains on earlier discharges and tests on the most recent ones, the way it would be used.
-Writes model/report.md, model/*.png, model/coefficients.csv and the table mart.discharge_risk_scores.
+Writes model/report.md, model/*.png, model/coefficients.csv, model/fairness.csv and the table
+mart.discharge_risk_scores.
 """
 import json
 import warnings
@@ -20,6 +21,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import average_precision_score, roc_auc_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from scipy.stats import fisher_exact
 
 matplotlib.use("Agg")
 warnings.filterwarnings("ignore", category=FutureWarning)  # sklearn 1.10 renamed C; keep C for older versions
@@ -79,7 +81,19 @@ select i.stay_id, i.patient_id, i.discharge_date, i.hospital_name,
 from idx i
 left join enc using (stay_id)
 left join cond using (stay_id)
+order by i.stay_id  -- fixed row order, so the seeded bootstraps give the same answer every run
 """
+
+# Audit-only attributes: joined onto the test set for the fairness check, never used as model features.
+AUDIT_SQL = """
+select r.stay_id, p.race, p.ethnicity
+from mart.v_readmissions_30d r
+join mart.v_patients p using (patient_id)
+"""
+AUDIT_DIMS = {"payer_type": "Payer", "sex": "Sex", "race": "Race", "ethnicity": "Ethnicity", "age_band": "Age band"}
+AGE_BANDS = ([0, 18, 45, 65, 80, 200], ["Under 18", "18-44", "45-64", "65-79", "80+"])
+MIN_POS_FOR_AUC = 10  # fewer readmissions than this in a subgroup: AUC is reported as "too few"
+N_BOOT = 2000
 
 CATEGORICAL = ["sex", "payer_type", "condition_group"]
 NUMERIC = ["age_at_admit", "los_days", "icu_flag", "log_stay_cost", "prior_admits_12m", "ed_visits_6m",
@@ -157,6 +171,105 @@ def plot_capacity(curve: pd.DataFrame, base_rate: float, path: pathlib.Path) -> 
     ax.grid(alpha=0.3); ax.legend(frameon=False); fig.tight_layout(); fig.savefig(path); plt.close(fig)
 
 
+def boot_recall(flag_pos: np.ndarray, rng: np.random.Generator) -> np.ndarray:
+    """Bootstrap distribution of recall: resample a group's readmitted patients with replacement.
+    The call list is held fixed (the 20% threshold is set once on the whole test period)."""
+    return flag_pos[rng.integers(0, len(flag_pos), (N_BOOT, len(flag_pos)))].mean(axis=1)
+
+
+def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
+    p = k / n
+    centre, half = (p + z * z / (2 * n)) / (1 + z * z / n), z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
+    return max(0.0, centre - half), min(1.0, centre + half)
+
+
+def subgroup_audit(test: pd.DataFrame, score: np.ndarray, share: float) -> pd.DataFrame:
+    """Recall, precision, share called and AUC by subgroup, at the call-capacity cut-off set on the whole
+    test set. Recall gets a 95% bootstrap CI (Wilson when every or no readmission was called, where the
+    bootstrap collapses to a single point). Each group's recall is compared with everyone else's by
+    Fisher's exact test, Holm-corrected across the groups with enough readmissions to judge."""
+    t = test.copy()
+    k = int(round(share * len(t)))
+    t["flagged"] = False
+    t.iloc[np.argsort(-score)[:k], t.columns.get_loc("flagged")] = True
+    t["score"] = score
+    t["age_band"] = pd.cut(t.age_at_admit, AGE_BANDS[0], labels=AGE_BANDS[1], right=False).astype(str)
+    rng = np.random.default_rng(1)
+    rows = []
+    groups = [("Overall", "All test discharges", np.ones(len(t), dtype=bool))]
+    for dim, dim_label in AUDIT_DIMS.items():
+        vals = t[dim].fillna("Unknown")
+        for val in sorted(vals.unique(), key=lambda v: (AGE_BANDS[1].index(v) if v in AGE_BANDS[1] else 0, v)):
+            groups.append((dim_label, val, (vals == val).to_numpy()))
+    for dim_label, val, m in groups:
+        g, rest = t[m], t[~m]
+        pos = g.readmitted_30d.to_numpy() == 1
+        n_pos, n_called = int(pos.sum()), int(g.flagged.sum())
+        tp = int((g.flagged.to_numpy() & pos).sum())
+        row = dict(dimension=dim_label, subgroup=val, n_discharges=len(g), n_readmissions=n_pos,
+                   n_called=n_called, n_readmissions_called=tp, share_called=g.flagged.mean(),
+                   recall=np.nan, recall_ci_low=np.nan, recall_ci_high=np.nan, recall_ci_method="",
+                   precision=tp / n_called if n_called else np.nan,
+                   auc=round(roc_auc_score(g.readmitted_30d, g.score), 3)
+                   if MIN_POS_FOR_AUC <= n_pos < len(g) else "too few",
+                   recall_rest=np.nan, recall_gap_vs_rest=np.nan, fisher_p=np.nan)
+        if n_pos:
+            row["recall"] = tp / n_pos
+            if 0 < tp < n_pos:
+                lo, hi = np.percentile(boot_recall(g.flagged.to_numpy()[pos].astype(float), rng), [2.5, 97.5])
+                row["recall_ci_method"] = "bootstrap"
+            else:
+                lo, hi = wilson(tp, n_pos)
+                row["recall_ci_method"] = "wilson"
+            row["recall_ci_low"], row["recall_ci_high"] = lo, hi
+            rpos = rest.readmitted_30d.to_numpy() == 1
+            if rpos.sum():
+                rtp = int((rest.flagged.to_numpy() & rpos).sum())
+                row["recall_rest"] = rtp / rpos.sum()
+                row["recall_gap_vs_rest"] = row["recall"] - row["recall_rest"]
+                row["fisher_p"] = fisher_exact([[tp, n_pos - tp], [rtp, int(rpos.sum()) - rtp]])[1]
+        rows.append(row)
+    out = pd.DataFrame(rows)
+    judged = (out.dimension != "Overall") & (out.n_readmissions >= MIN_POS_FOR_AUC) & out.fisher_p.notna()
+    p = out.loc[judged, "fisher_p"].sort_values()
+    holm = np.minimum(1, np.maximum.accumulate(p.to_numpy() * (len(p) - np.arange(len(p)))))
+    out["fisher_p_holm"] = pd.Series(holm, index=p.index)
+    num = out.select_dtypes("number").columns.difference(["n_discharges", "n_readmissions", "n_called", "n_readmissions_called"])
+    out[num] = out[num].round(3)
+    return out
+
+
+def plot_fairness(f: pd.DataFrame, path: pathlib.Path) -> None:
+    d = f[(f.dimension != "Overall") & (f.n_readmissions > 0)].reset_index(drop=True)
+    overall = f.loc[f.dimension == "Overall", "recall"].iloc[0]
+    ypos, labels, y, prev = [], [], 0, None
+    for r in d.itertuples():
+        if prev is not None and r.dimension != prev:
+            y += 0.8  # gap between dimensions
+        ypos.append(y); labels.append(f"{r.dimension}: {r.subgroup}  ({r.n_readmissions} readm.)"); y += 1
+        prev = r.dimension
+    fig, ax = plt.subplots(figsize=(7.6, 0.32 * y + 1.4), dpi=150)
+    ink, accent = "#333333", "#2a6f97"
+    ax.axvline(overall * 100, color="#999", ls="--", lw=1)
+    ax.text(overall * 100, y - 0.2, f" overall {overall:.0%}", color="#555", fontsize=8, va="center")
+    for yy, r in zip(ypos, d.itertuples()):
+        thin = r.n_readmissions < MIN_POS_FOR_AUC
+        ax.plot([r.recall_ci_low * 100, r.recall_ci_high * 100], [yy, yy], color=accent, lw=2,
+                alpha=0.45 if thin else 1, solid_capstyle="round")
+        ax.plot(r.recall * 100, yy, "o", ms=6, color="white" if thin else accent, mec=accent, mew=1.6)
+    ax.set_yticks(ypos); ax.set_yticklabels(labels, fontsize=8, color=ink)
+    ax.set_ylim(y + 0.3, -0.7); ax.set_xlim(-2, 102)
+    ax.set_xlabel("Recall: % of the group's readmissions that got a call (95% CI)", fontsize=9, color=ink)
+    ax.set_title(f"Who the top-{int(CALL_CAPACITY * 100)}% call list reaches, by subgroup (test period)\n"
+                 f"Hollow dot = fewer than {MIN_POS_FOR_AUC} readmissions; groups with none are left off.\n"
+                 f"CI by bootstrap; Wilson where all of a group's readmissions were called",
+                 fontsize=10, color=ink, loc="left")
+    ax.grid(axis="x", alpha=0.25); ax.tick_params(length=0)
+    for sname in ("top", "right", "left"):
+        ax.spines[sname].set_visible(False)
+    fig.tight_layout(); fig.savefig(path); plt.close(fig)
+
+
 def main() -> None:
     con = duckdb.connect(str(ROOT / "warehouse" / "readmit.duckdb"))
     df = load(con)
@@ -186,6 +299,12 @@ def main() -> None:
     c = confusion_at_capacity(yt, best["p"], CALL_CAPACITY)
     curve = pd.DataFrame([confusion_at_capacity(yt, best["p"], s) for s in (0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.75, 1.0)])
     plot_confusion(c, len(test), OUT / "confusion_matrix.png")
+    # Subgroup audit of the chosen model on the test set at the call-capacity cut-off
+    audit = test.merge(con.execute(AUDIT_SQL).df(), on="stay_id", how="left")
+    assert (audit.stay_id.to_numpy() == test.stay_id.to_numpy()).all()
+    fairness = subgroup_audit(audit, best["p"], CALL_CAPACITY)
+    fairness.to_csv(OUT / "fairness.csv", index=False)
+    plot_fairness(fairness, OUT / "fairness_recall.png")
     plot_capacity(pd.concat([pd.DataFrame([dict(share=0, recall=0)]), curve]), yt.mean(), OUT / "capacity_curve.png")
 
     # Coefficients of the logistic model (odds ratio per 1 SD for numeric, vs. reference for categories)
@@ -219,18 +338,77 @@ def main() -> None:
         at_capacity=c, curve=curve.to_dict(orient="records"),
     )
     (OUT / "metrics.json").write_text(json.dumps(metrics, indent=2, default=float))
-    write_report(metrics, coefs)
+    write_report(metrics, coefs, fairness)
     print(json.dumps({k: metrics[k] for k in ("chosen_model", "n_train", "n_test", "test_positives", "auc", "avg_precision")}, indent=1))
     print({k: (round(v, 3) if isinstance(v, float) else v) for k, v in c.items()})
 
 
-def write_report(m: dict, coefs: pd.DataFrame) -> None:
+def fairness_text(f: pd.DataFrame) -> str:
+    """Plain-English summary of the subgroup audit, written from the numbers."""
+    o = f[f.dimension == "Overall"].iloc[0]
+    g = f[f.dimension != "Overall"]
+    judged = g[g.fisher_p_holm.notna()]
+    thin = g[(g.n_readmissions > 0) & (g.n_readmissions < MIN_POS_FOR_AUC)]
+    none = g[g.n_readmissions == 0]
+    def name(r):
+        return f"{r.dimension.lower()} {r.subgroup}"
+    under = judged[judged.recall_gap_vs_rest < 0].sort_values("recall_gap_vs_rest")
+    noise = under[under.fisher_p >= 0.05]
+    flagged = under[under.fisher_p < 0.05]
+    lead = (f"The {int(CALL_CAPACITY * 100)}% call list reaches {o.recall:.0%} of all {o.n_readmissions} test "
+            f"readmissions (95% CI {o.recall_ci_low:.0%} to {o.recall_ci_high:.0%}). {len(judged)} groups have at "
+            f"least {MIN_POS_FOR_AUC} readmissions, enough to judge. ")
+    if not len(flagged):
+        lead += "None of them is reached noticeably less often than everyone else. "
+    else:
+        lead += ("The score under-reaches " + " and ".join(f"**{name(r)}**" for r in flagged.itertuples())
+                 + (", by " + " and ".join(f"{abs(r.recall_gap_vs_rest) * 100:.0f}" for r in flagged.itertuples())
+                    + " points of recall")
+                 + (". These gaps are large, but each rests on a handful of patients: they would show up by chance "
+                    "less than 5% of the time for one group, yet with this many groups tested at least one gap this "
+                    "size is not surprising (none survives a Holm correction). Treat them as leads to re-test on "
+                    "real data, not as proof of bias. "
+                    if (flagged.fisher_p_holm >= 0.05).all() else
+                    ". Gaps that survive a Holm correction for the number of groups tested are unlikely to be noise. "))
+    if len(noise):
+        items = [f"{name(r)} ({abs(r.recall_gap_vs_rest) * 100:.0f} points)" for r in noise.itertuples()]
+        lead += "Smaller shortfalls for " + (", ".join(items[:-1]) + " and " if len(items) > 1 else "") + items[-1] + " are within noise. "
+    parts = [lead]
+    bullets = []
+    for r in flagged.itertuples():
+        why = (f" The list already calls {r.share_called:.0%} of this group, more than its share, so the gap is not "
+               f"about coverage: the score ranks patients poorly within the group (AUC {r.auc} vs {o.auc} overall)."
+               if r.share_called > CALL_CAPACITY and isinstance(r.auc, float) and r.auc < o.auc else "")
+        bullets.append(f"- **{r.dimension}: {r.subgroup}.** {r.n_readmissions_called} of {r.n_readmissions} "
+                       f"readmissions called ({r.recall:.0%}, CI {r.recall_ci_low:.0%} to {r.recall_ci_high:.0%}) vs "
+                       f"{r.recall_rest:.0%} for everyone else; Fisher p = {r.fisher_p:.3f}, "
+                       f"{r.fisher_p_holm:.2f} after Holm.{why}")
+    if bullets:
+        parts.append("\n\n" + "\n".join(bullets) + "\n\n")
+    if len(thin):
+        worst = thin.sort_values("recall").iloc[0]
+        parts.append(f"{len(thin)} smaller groups have 1 to {MIN_POS_FOR_AUC - 1} readmissions each "
+                     f"(lowest: {name(worst)}, {worst.n_readmissions_called} of {worst.n_readmissions}, CI "
+                     f"{worst.recall_ci_low:.0%} to {worst.recall_ci_high:.0%}); their intervals are too wide to "
+                     "show a gap or rule one out. ")
+    if len(none):
+        parts.append(f"{len(none)} groups had no readmissions in the test period "
+                     f"({', '.join(name(r) for r in none.itertuples())}), so recall cannot be measured for them.")
+    return "".join(parts)
+
+
+def write_report(m: dict, coefs: pd.DataFrame, fairness: pd.DataFrame) -> None:
     c = m["at_capacity"]
     lift = c["recall"] / m["call_capacity"]
     calls_per_catch = c["calls"] / max(c["tp"], 1)
     top = coefs[coefs.coef > 0].head(6)
     rows = "\n".join(f"| {int(r.share*100)}% | {r.calls:,} | {r.tp} of {r.tp + r.fn} ({r.recall:.0%}) | {r.precision:.1%} |"
                      for r in pd.DataFrame(m["curve"]).itertuples())
+    frows = "\n".join(
+        f"| {r.dimension}: {r.subgroup} | {r.n_discharges:,} | {r.n_readmissions} | {r.share_called:.0%} | "
+        + (f"{r.recall:.0%} ({r.recall_ci_low:.0%}–{r.recall_ci_high:.0%}){'*' if r.recall_ci_method == 'wilson' else ''}"
+           if r.n_readmissions else "–")
+        + f" | {'–' if pd.isna(r.precision) else f'{r.precision:.0%}'} | {r.auc} |" for r in fairness.itertuples())
     drivers = "\n".join(f"- **{r.label}** (odds × {r.odds_ratio:.2f})" for r in top.itertuples())
     text = f"""# Readmission risk score: who gets a follow-up call first
 
@@ -280,12 +458,35 @@ Odds ratios for numeric features are per one standard deviation. Categories are 
 regularization (no single reference group), so read their ratios as relative to an average discharge.
 The valve-surgery weight is large because the much bigger CABG surgery group almost never readmits.
 
+## Fairness check
+
+![Recall by subgroup](fairness_recall.png)
+
+Does the call list reach readmitted patients equally across groups? For each group: how many of its
+readmitted patients landed in the top {int(m['call_capacity']*100)}% (recall), with a 95% bootstrap interval.
+Race and ethnicity are not model inputs; they were joined on only for this check. Payer and sex are inputs.
+"Within noise" is judged by Fisher's exact test of the group's recall against everyone else's, corrected
+(Holm) for the number of groups tested. Full table: `fairness.csv`.
+
+{fairness_text(fairness)}
+
+| Group | Discharges | Readmissions | Share called | Recall (95% CI) | Precision | AUC |
+|---|---|---|---|---|---|---|
+{frows}
+
+\* Every (or no) readmission in the group was called, so the bootstrap interval collapses to a single point;
+the Wilson interval is shown instead. Group labels for race and ethnicity are as Synthea records them.
+
 ## Limits
 
 - Synthea data: readmissions are rarer than in real hospitals, so absolute probabilities are low and the
   test set has few positive cases. Expect wide uncertainty around these numbers.
 - The score ranks patients; it is not a calibrated probability for an individual.
-- It has not been checked for fairness across race, payer or language. That check is required before use.
+- Fairness was checked on the test period across payer, sex, race, ethnicity and age band (see
+  "Fairness check" above). With {m['test_positives']} test readmissions most subgroup gaps cannot be told
+  apart from noise, and small groups cannot be judged at all; re-run the audit on real hospital data,
+  with more readmissions, before use.
+  Language is not in the Synthea data and could not be checked.
 """
     (OUT / "report.md").write_text(text)
 
