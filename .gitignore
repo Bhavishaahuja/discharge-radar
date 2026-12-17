@@ -1,0 +1,10 @@
+# Generated data: rebuild with the steps in README.md
+/data
+/tools
+/warehouse
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.pytest_cache/
+.venv/
+.env
