@@ -2,30 +2,31 @@
 
 All views live in the `mart` schema of `warehouse/readmit.duckdb` and are rebuilt by `etl/load.py`.
 Source data is synthetic (Synthea). Diagnoses arrive as SNOMED CT and are mapped to ICD-10-CM through
-`ref.condition_crosswalk` (hand-curated for the 66 reason codes that appear on inpatient and ED encounters).
-Synthea codes procedures in SNOMED CT, not CPT: CPT is licensed by the AMA and no free generator ships it.
+`ref.condition_crosswalk` (hand-curated for the 75 reason codes that appear on inpatient and ED encounters).
+Synthea codes procedures in SNOMED CT (dental procedures in CDT), not CPT: CPT is licensed by the AMA and
+no free generator ships it. Dental visits that Synthea files as inpatient are left out of `v_inpatient_stays`.
 
 | View | Grain | Rows |
 |---|---|---|
-| [`v_patients`](#v_patients) | one row per synthetic patient, de-identified | 22,248 |
-| [`v_encounters`](#v_encounters) | one row per encounter (all settings) from 2016 on, with the patient's age, payer and facility at the time of the visit | 1,165,622 |
-| [`v_inpatient_stays`](#v_inpatient_stays) | one row per inpatient stay, classified for readmission logic | 14,914 |
-| [`v_index_admissions`](#v_index_admissions) | every inpatient stay with the rule that decides whether it can start a 30-day readmission window | 14,914 |
-| [`v_readmissions_30d`](#v_readmissions_30d) | one row per index admission (is_index = true) with its 30-day outcome | 4,189 |
-| [`v_los_summary`](#v_los_summary) | length of stay by discharge month, hospital, service line and condition | 10,570 |
-| [`v_cost_per_encounter`](#v_cost_per_encounter) | cost of each encounter in the study period, split into what the payer paid and what was left to the patient | 1,112,180 |
-| [`v_readmission_rates`](#v_readmission_rates) | aggregated 30-day readmission rates in long format, ready for a dashboard | 1,272 |
-| [`v_hedis_a1c_testing`](#v_hedis_a1c_testing) | one row per patient per measurement year in the denominator | 20,903 |
-| [`v_hedis_followup_after_discharge`](#v_hedis_followup_after_discharge) | one row per index discharge with whether the patient was seen in an outpatient setting within 7 and 30 days | 4,002 |
+| [`v_patients`](#v_patients) | one row per synthetic patient, de-identified | 22,122 |
+| [`v_encounters`](#v_encounters) | one row per encounter (all settings) from 2016 on, with the patient's age, payer and facility at the time of the visit | 1,167,887 |
+| [`v_inpatient_stays`](#v_inpatient_stays) | one row per inpatient stay, classified for readmission logic | 14,757 |
+| [`v_index_admissions`](#v_index_admissions) | every inpatient stay with the rule that decides whether it can start a 30-day readmission window | 14,757 |
+| [`v_readmissions_30d`](#v_readmissions_30d) | one row per index admission (is_index = true) with its 30-day outcome | 4,060 |
+| [`v_los_summary`](#v_los_summary) | length of stay by discharge month, hospital, service line and condition | 10,646 |
+| [`v_cost_per_encounter`](#v_cost_per_encounter) | cost of each encounter in the study period, split into what the payer paid and what was left to the patient | 1,115,362 |
+| [`v_readmission_rates`](#v_readmission_rates) | aggregated 30-day readmission rates in long format, ready for a dashboard | 1,299 |
+| [`v_hedis_a1c_testing`](#v_hedis_a1c_testing) | one row per patient per measurement year in the denominator | 21,537 |
+| [`v_hedis_followup_after_discharge`](#v_hedis_followup_after_discharge) | one row per index discharge with whether the patient was seen in an outpatient setting within 7 and 30 days | 3,901 |
 | [`v_quality_measure_summary`](#v_quality_measure_summary) | the two HEDIS-style measures as numerator / denominator / rate, by measurement year and payer type | 300 |
-| [`v_department_outliers`](#v_department_outliers) | observed vs expected 30-day readmissions by department (service line), overall and within each hospital, using indirect standardization | 587 |
+| [`v_department_outliers`](#v_department_outliers) | observed vs expected 30-day readmissions by department (service line), overall and within each hospital, using indirect standardization | 588 |
 | [`v_cms_benchmark`](#v_cms_benchmark) | our cohort's 30-day readmission rate next to real hospitals' rates from CMS Care Compare (Hospital Readmissions Reduction Program), for the condition cohorts CMS publishes | 6 |
 
 ## v_patients
 
 one row per synthetic patient, de-identified. Names, SSN, street address and ZIP stay in raw.patients and are never exposed.
 
-Source: [`sql/views/01_v_patients.sql`](../sql/views/01_v_patients.sql) · 22,248 rows
+Source: [`sql/views/01_v_patients.sql`](../sql/views/01_v_patients.sql) · 22,122 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -44,7 +45,7 @@ Source: [`sql/views/01_v_patients.sql`](../sql/views/01_v_patients.sql) · 22,24
 
 one row per encounter (all settings) from 2016 on, with the patient's age, payer and facility at the time of the visit.
 
-Source: [`sql/views/02_v_encounters.sql`](../sql/views/02_v_encounters.sql) · 1,165,622 rows
+Source: [`sql/views/02_v_encounters.sql`](../sql/views/02_v_encounters.sql) · 1,167,887 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -74,9 +75,9 @@ Source: [`sql/views/02_v_encounters.sql`](../sql/views/02_v_encounters.sql) · 1
 
 ## v_inpatient_stays
 
-one row per inpatient stay, classified for readmission logic. admission_type comes from the crosswalk (reason diagnosis); an ICU or isolation admission is always treated as acute, whatever the diagnosis.
+one row per inpatient stay, classified for readmission logic. admission_type comes from the crosswalk (reason diagnosis); an ICU or isolation admission is always treated as acute, whatever the diagnosis. Dental visits are not hospital stays: Synthea v4 files some of them under the inpatient class, so any inpatient encounter with a dental (CDT) procedure or a dental reason is left out.
 
-Source: [`sql/views/03_v_inpatient_stays.sql`](../sql/views/03_v_inpatient_stays.sql) · 14,914 rows
+Source: [`sql/views/03_v_inpatient_stays.sql`](../sql/views/03_v_inpatient_stays.sql) · 14,757 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -117,7 +118,7 @@ Source: [`sql/views/03_v_inpatient_stays.sql`](../sql/views/03_v_inpatient_stays
 
 every inpatient stay with the rule that decides whether it can start a 30-day readmission window. Rules follow the spirit of the CMS Hospital-Wide Readmission measure. Filter is_index = true for the readmission denominator.
 
-Source: [`sql/views/04_v_index_admissions.sql`](../sql/views/04_v_index_admissions.sql) · 14,914 rows
+Source: [`sql/views/04_v_index_admissions.sql`](../sql/views/04_v_index_admissions.sql) · 14,757 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -161,7 +162,7 @@ Source: [`sql/views/04_v_index_admissions.sql`](../sql/views/04_v_index_admissio
 
 one row per index admission (is_index = true) with its 30-day outcome. Readmission = any UNPLANNED inpatient stay at any hospital that starts within 30 days of discharge. Planned stays (staged surgery, chemotherapy, transplant, rehab) are not counted, as in the CMS Planned Readmission Algorithm. ED visits that did not lead to admission are tracked separately.
 
-Source: [`sql/views/05_v_readmissions_30d.sql`](../sql/views/05_v_readmissions_30d.sql) · 4,189 rows
+Source: [`sql/views/05_v_readmissions_30d.sql`](../sql/views/05_v_readmissions_30d.sql) · 4,060 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -199,7 +200,7 @@ Source: [`sql/views/05_v_readmissions_30d.sql`](../sql/views/05_v_readmissions_3
 
 length of stay by discharge month, hospital, service line and condition. Sums are included so averages can be re-aggregated correctly (sum of days / sum of stays). Covers all adult inpatient stays discharged alive in the study period, planned or not.
 
-Source: [`sql/views/06_v_los_summary.sql`](../sql/views/06_v_los_summary.sql) · 10,570 rows
+Source: [`sql/views/06_v_los_summary.sql`](../sql/views/06_v_los_summary.sql) · 10,646 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -223,7 +224,7 @@ Source: [`sql/views/06_v_los_summary.sql`](../sql/views/06_v_los_summary.sql) ·
 
 cost of each encounter in the study period, split into what the payer paid and what was left to the patient. Synthea costs are simulated claim amounts in USD.
 
-Source: [`sql/views/07_v_cost_per_encounter.sql`](../sql/views/07_v_cost_per_encounter.sql) · 1,112,180 rows
+Source: [`sql/views/07_v_cost_per_encounter.sql`](../sql/views/07_v_cost_per_encounter.sql) · 1,115,362 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -248,7 +249,7 @@ Source: [`sql/views/07_v_cost_per_encounter.sql`](../sql/views/07_v_cost_per_enc
 
 aggregated 30-day readmission rates in long format, ready for a dashboard. One row per (dimension, dimension_value, discharge_year). discharge_year = 0 means all years. dimension is one of: overall, condition_group, service_line, payer_type, age_group, sex, hospital.
 
-Source: [`sql/views/08_v_readmission_rates.sql`](../sql/views/08_v_readmission_rates.sql) · 1,272 rows
+Source: [`sql/views/08_v_readmission_rates.sql`](../sql/views/08_v_readmission_rates.sql) · 1,299 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -268,7 +269,7 @@ Source: [`sql/views/08_v_readmission_rates.sql`](../sql/views/08_v_readmission_r
 
 one row per patient per measurement year in the denominator. Modeled on HEDIS "Hemoglobin A1c Control for Patients With Diabetes" (HBD) and the older Comprehensive Diabetes Care HbA1c testing rate. Simplified for synthetic data: Denominator: age 18-75 on Dec 31, a diabetes diagnosis active during the year, alive at year end, at least one encounter in the year (stand-in for enrollment); hospice patients excluded. Numerator:   at least one HbA1c lab (LOINC 4548-4) during the year. Control:     most recent HbA1c in the year < 8.0% (HBD "control") and > 9.0% (poor control).
 
-Source: [`sql/views/09_v_hedis_a1c_testing.sql`](../sql/views/09_v_hedis_a1c_testing.sql) · 20,903 rows
+Source: [`sql/views/09_v_hedis_a1c_testing.sql`](../sql/views/09_v_hedis_a1c_testing.sql) · 21,537 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -289,7 +290,7 @@ Source: [`sql/views/09_v_hedis_a1c_testing.sql`](../sql/views/09_v_hedis_a1c_tes
 
 one row per index discharge with whether the patient was seen in an outpatient setting within 7 and 30 days. Modeled on HEDIS Transitions of Care "patient engagement after inpatient discharge" and the 7/30-day windows of HEDIS FUH. Denominator: index admissions (v_index_admissions.is_index) for patients alive 30 days after discharge and not readmitted on the day of discharge. Numerator:   ambulatory, outpatient, wellness, virtual or home visit 1-7 (or 1-30) days after discharge, and before any readmission.
 
-Source: [`sql/views/10_v_hedis_followup_after_discharge.sql`](../sql/views/10_v_hedis_followup_after_discharge.sql) · 4,002 rows
+Source: [`sql/views/10_v_hedis_followup_after_discharge.sql`](../sql/views/10_v_hedis_followup_after_discharge.sql) · 3,901 rows
 
 | Column | Type | Meaning |
 |---|---|---|
@@ -328,7 +329,7 @@ Source: [`sql/views/11_v_quality_measure_summary.sql`](../sql/views/11_v_quality
 
 observed vs expected 30-day readmissions by department (service line), overall and within each hospital, using indirect standardization. level = 'service_line':          a department across all hospitals. Expected = what the department's patients would have had at the overall rate for their age group. level = 'hospital_service_line': a department within one hospital. Expected = what its patients would have had at the cohort-wide rate for their condition and age group (adjusts for case mix, so it compares hospitals treating similar patients). z_score uses the binomial variance of the expected count. Flags need at least 25 index admissions.
 
-Source: [`sql/views/12_v_department_outliers.sql`](../sql/views/12_v_department_outliers.sql) · 587 rows
+Source: [`sql/views/12_v_department_outliers.sql`](../sql/views/12_v_department_outliers.sql) · 588 rows
 
 | Column | Type | Meaning |
 |---|---|---|

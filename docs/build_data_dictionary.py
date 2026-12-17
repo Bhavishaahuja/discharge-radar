@@ -123,11 +123,13 @@ def header(path: pathlib.Path) -> str:
 
 def main() -> int:
     con = duckdb.connect(str(ROOT / "warehouse" / "readmit.duckdb"), read_only=True)
+    n_codes = con.execute("select count(*) from ref.condition_crosswalk").fetchone()[0]
     out = ["# Data dictionary", "",
            "All views live in the `mart` schema of `warehouse/readmit.duckdb` and are rebuilt by `etl/load.py`.",
            "Source data is synthetic (Synthea). Diagnoses arrive as SNOMED CT and are mapped to ICD-10-CM through",
-           "`ref.condition_crosswalk` (hand-curated for the 66 reason codes that appear on inpatient and ED encounters).",
-           "Synthea codes procedures in SNOMED CT, not CPT: CPT is licensed by the AMA and no free generator ships it.", "",
+           f"`ref.condition_crosswalk` (hand-curated for the {n_codes} reason codes that appear on inpatient and ED encounters).",
+           "Synthea codes procedures in SNOMED CT (dental procedures in CDT), not CPT: CPT is licensed by the AMA and",
+           "no free generator ships it. Dental visits that Synthea files as inpatient are left out of `v_inpatient_stays`.", "",
            "| View | Grain | Rows |", "|---|---|---|"]
     sections, missing = [], []
     for f in sorted((ROOT / "sql" / "views").glob("*.sql")):

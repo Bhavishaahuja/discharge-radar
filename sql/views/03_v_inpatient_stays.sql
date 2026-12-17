@@ -1,6 +1,8 @@
 -- v_inpatient_stays: one row per inpatient stay, classified for readmission logic.
 -- admission_type comes from the crosswalk (reason diagnosis); an ICU or isolation admission
 -- is always treated as acute, whatever the diagnosis.
+-- Dental visits are not hospital stays: Synthea v4 files some of them under the inpatient class, so
+-- any inpatient encounter with a dental (CDT) procedure or a dental reason is left out.
 create or replace view mart.v_inpatient_stays as
 select
     e.encounter_id                                   as stay_id,
@@ -43,4 +45,6 @@ select
 from mart.v_encounters e
 join mart.v_patients p using (patient_id)
 left join ref.condition_crosswalk cw on cw.snomed_code = e.reason_snomed_code
-where e.encounter_class = 'inpatient';
+where e.encounter_class = 'inpatient'
+  and coalesce(cw.admission_type, '') <> 'dental'
+  and not exists (select 1 from raw.procedures pr where pr.encounter_id = e.encounter_id and pr.code_system = 'CDT');
