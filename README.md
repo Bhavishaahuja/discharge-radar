@@ -1,5 +1,7 @@
 # Discharge Radar
 
+[![CI](https://github.com/Bhavishaahuja/discharge-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/Bhavishaahuja/discharge-radar/actions/workflows/ci.yml)
+
 **A 30-day hospital readmissions and quality tracker:** SQL views over EHR-shaped data, a dashboard, a risk
 score that decides who gets a follow-up call first, and an "Ask the data" assistant that turns plain-English
 questions into SQL without ever returning patient-level rows.

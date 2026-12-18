@@ -21,6 +21,10 @@ counts, not percentages.
 
 ## Power BI
 
+Shortcuts in [`powerbi/`](powerbi): `discharge_radar_theme.json` (View → Themes → Browse for themes) matches
+the preview's colors, and `measures.dax` holds every measure below, ready to paste.
+Save screenshots of the finished pages to `dashboard/screenshots/` (see the README).
+
 1. **Get data → Text/CSV**, load each file. In Power Query set `discharge_month` to *Date*.
 2. Create a date table and relate it to `readmission_fact_monthly[discharge_month]`:
    ```DAX
