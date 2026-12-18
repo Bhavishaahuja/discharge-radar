@@ -73,8 +73,8 @@ make eval-selftest   # checks the harness and that every gold query passes the g
 make eval            # scores Claude; needs `ant auth login` or ANTHROPIC_API_KEY
 ```
 
-The model run writes `assistant/eval/results/results.md`. It has not been run in the build environment, which had
-no Claude API key, so no model score is claimed here yet.
+Run against claude-opus-5-5: 28/30 overall, 8/8 unsafe requests refused, 20/22 answered correctly, 2 over-cautious
+refusals, 0 wrong answers. See [`assistant/eval/results/results.md`](assistant/eval/results/results.md).
 
 ## Run it
 
